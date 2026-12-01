@@ -1,0 +1,1142 @@
+{
+  "schema": 2,
+  "csv_sha256": "4e17124f9b71f848bd9d7bfba40eeeaa57840462ad30f0f19d07e59f61f8fd56",
+  "records": 27,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "97478fafe9813ed7744e171b488de155a5efbd75b1fc340a8730bd96b6b629b2",
+      "region_id": "confirmed-97478fafe9813ed7-0",
+      "box": [
+        82.0019,
+        342.0006,
+        178.0019,
+        416.0
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__50.png",
+          "file_sha256": "45d9687999675a6bfd0959435c3a683c1420b8cb15464e981140511d115c2101",
+          "image_id": "97478fafe9813ed7744e171b488de155a5efbd75b1fc340a8730bd96b6b629b2",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 50,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "A small square visibly bears the scale value 2x. The value is a fixed label.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\47.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+      "region_id": "confirmed-fb5d874bad909aa7-0",
+      "box": [
+        49.001,
+        14.0008,
+        110.999,
+        32.0003
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__65.png",
+          "file_sha256": "8df2c313682850806876526a0c89e24cfaabeb9fb22560004c5a6f7417eb8de3",
+          "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+          "width": 256,
+          "height": 176,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 65,
+            "name": "example"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The orange, blue and turquoise social buttons each show SHARE. The brand icons are separate.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\82.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+      "region_id": "confirmed-fb5d874bad909aa7-1",
+      "box": [
+        172.9997,
+        14.0008,
+        235.0003,
+        32.0003
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__65.png",
+          "file_sha256": "8df2c313682850806876526a0c89e24cfaabeb9fb22560004c5a6f7417eb8de3",
+          "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+          "width": 256,
+          "height": 176,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 65,
+            "name": "example"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The orange, blue and turquoise social buttons each show SHARE. The brand icons are separate.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\82.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+      "region_id": "confirmed-fb5d874bad909aa7-2",
+      "box": [
+        179.0003,
+        58.0008,
+        241.001,
+        76.0003
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__65.png",
+          "file_sha256": "8df2c313682850806876526a0c89e24cfaabeb9fb22560004c5a6f7417eb8de3",
+          "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+          "width": 256,
+          "height": 176,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 65,
+            "name": "example"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The orange, blue and turquoise social buttons each show SHARE. The brand icons are separate.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\82.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+      "region_id": "confirmed-9fddb6dc3225a00e-0",
+      "box": [
+        709.9974,
+        91.0035,
+        775.9962,
+        113.9994
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__81.png",
+          "file_sha256": "6fd354f54d9a79a9b33f05d3d112ce86f50b4a88bab06953d60444fb4436ac11",
+          "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+          "width": 810,
+          "height": 810,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 81,
+            "name": "TutorialAtlas"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The three color-coded social buttons visibly read SHARE. The icons identify the services.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\51.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+      "region_id": "confirmed-9fddb6dc3225a00e-1",
+      "box": [
+        46.9962,
+        135.999,
+        111.9987,
+        159.003
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__81.png",
+          "file_sha256": "6fd354f54d9a79a9b33f05d3d112ce86f50b4a88bab06953d60444fb4436ac11",
+          "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+          "width": 810,
+          "height": 810,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 81,
+            "name": "TutorialAtlas"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The three color-coded social buttons visibly read SHARE. The icons identify the services.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\51.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+      "region_id": "confirmed-9fddb6dc3225a00e-2",
+      "box": [
+        170.0028,
+        133.9983,
+        238.0023,
+        159.003
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__81.png",
+          "file_sha256": "6fd354f54d9a79a9b33f05d3d112ce86f50b4a88bab06953d60444fb4436ac11",
+          "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+          "width": 810,
+          "height": 810,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 81,
+            "name": "TutorialAtlas"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The three color-coded social buttons visibly read SHARE. The icons identify the services.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\51.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "e111d0e3914ee1b9c10fe300628e3b465298e49557370f03700a7076bcadc2ad",
+      "region_id": "confirmed-e111d0e3914ee1b9-0",
+      "box": [
+        46.0006,
+        172.0013,
+        89.001,
+        206.999
+      ],
+      "sources": [
+        {
+          "path": "resources.assets__95.png",
+          "file_sha256": "14d86b9e8a6e61be6d22fd50be1c73743fd5bf0d4db77acb3a17ffbb6cb588a3",
+          "image_id": "e111d0e3914ee1b9c10fe300628e3b465298e49557370f03700a7076bcadc2ad",
+          "width": 256,
+          "height": 256,
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 95,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The small square visibly reads 1x, which is a fixed scale value.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\71.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c",
+      "region_id": "confirmed-581a44fd8eab91f5-0",
+      "box": [
+        96.0102,
+        274.0019,
+        406.999,
+        381.0099
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets__22.png",
+          "file_sha256": "60a365fdbf3774fb70683e308a49a77519194391c638c2c628eb4b899d75a466",
+          "image_id": "581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 22,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The candle loop contains the full game name including the ornate letter S. Other frames repeat this title. The region is a representative full frame for the animation.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\26.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed",
+      "region_id": "confirmed-a1555d489d47cdac-0",
+      "box": [
+        0.0,
+        1379.9834,
+        231.9974,
+        1489.0189
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets__25.png",
+          "file_sha256": "2aa49ba23aec85412a64f61341f7289ce484b52ba348339436d6d37fcbd6232e",
+          "image_id": "a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed",
+          "width": 2048,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 25,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "An animated title consists of progressively revealed letters. The readable final text follows a separate ornate S on this atlas. Other partial frames are stages of the same animation.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\52.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "42cc60ca15c884824bb573d15e41bfbd4e03cd4eed81290eaea29c19c5c8f663",
+      "region_id": "confirmed-42cc60ca15c88482-0",
+      "box": [
+        615.424,
+        486.4,
+        683.008,
+        618.496
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets__27.png",
+          "file_sha256": "0b9e726e132511a87237dfee4bb19c1dd0ff82ac7e2ba8bb24f30d79804a3d60",
+          "image_id": "42cc60ca15c884824bb573d15e41bfbd4e03cd4eed81290eaea29c19c5c8f663",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 27,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Rotated the atlas crop to read the ornate capital and following letters. The small caption beside the animal sketch remains illegible at native pixel resolution.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\1.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+      "region_id": "confirmed-5ff85d6261f7ce4e-0",
+      "box": [
+        131.072,
+        354.304,
+        251.904,
+        368.64
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets__29.png",
+          "file_sha256": "dc81b2bed9b5f0db316fc8df657e6905c00c8b4d210bbad37cfbb8dc2c96ce3d",
+          "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 29,
+            "name": "MenuArt"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The two menu phrases are readable when enlarged. The faint annotations beside the brewing diagram are too small to transcribe faithfully.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\2.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+      "region_id": "confirmed-5ff85d6261f7ce4e-1",
+      "box": [
+        151.552,
+        378.88,
+        233.472,
+        393.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets__29.png",
+          "file_sha256": "dc81b2bed9b5f0db316fc8df657e6905c00c8b4d210bbad37cfbb8dc2c96ce3d",
+          "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 29,
+            "name": "MenuArt"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The two menu phrases are readable when enlarged. The faint annotations beside the brewing diagram are too small to transcribe faithfully.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\2.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d",
+      "region_id": "confirmed-8a581d2f4809800f-0",
+      "box": [
+        742.0006,
+        312.0026,
+        856.0026,
+        370.0019
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__116.png",
+          "file_sha256": "6c582c5fee56bf63aec64eaaf4f4d31bc1f1562af6f556bf615f581fa814a145",
+          "image_id": "8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 116,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The final unrotated frame contains the death message after a separately composed initial. Animation frames crop the message as it appears. Preserve frame order in the engine adapter.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\40.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "region_id": "confirmed-db3bdd302d6fef97-0",
+      "box": [
+        528.9984,
+        1030.0006,
+        694.999,
+        1044.009
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__141.png",
+          "file_sha256": "b9540f3a3bd7a006847f0bb0800041233f6df21879a54a0826429f605c732093",
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The map labels are readable at native resolution. Compass markings and grid numbers remain map coordinates. The Gothic year prefix is faint.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\69.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "region_id": "confirmed-db3bdd302d6fef97-1",
+      "box": [
+        527.0016,
+        1050.9926,
+        702.0032,
+        1073.9917
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__141.png",
+          "file_sha256": "b9540f3a3bd7a006847f0bb0800041233f6df21879a54a0826429f605c732093",
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The map labels are readable at native resolution. Compass markings and grid numbers remain map coordinates. The Gothic year prefix is faint.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\69.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "region_id": "confirmed-db3bdd302d6fef97-2",
+      "box": [
+        530.0019,
+        1079.9923,
+        742.0006,
+        1096.0077
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__141.png",
+          "file_sha256": "b9540f3a3bd7a006847f0bb0800041233f6df21879a54a0826429f605c732093",
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The map labels are readable at native resolution. Compass markings and grid numbers remain map coordinates. The Gothic year prefix is faint.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\69.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "region_id": "confirmed-db3bdd302d6fef97-3",
+      "box": [
+        10.9978,
+        1707.991,
+        224.0,
+        1789.0099
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__141.png",
+          "file_sha256": "b9540f3a3bd7a006847f0bb0800041233f6df21879a54a0826429f605c732093",
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The map labels are readable at native resolution. Compass markings and grid numbers remain map coordinates. The Gothic year prefix is faint.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\69.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-0",
+      "box": [
+        1134.592,
+        201.728,
+        1210.368,
+        232.448
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-1",
+      "box": [
+        1169.408,
+        241.664,
+        1263.616,
+        263.168
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-2",
+      "box": [
+        1243.136,
+        324.608,
+        1288.192,
+        360.448
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-3",
+      "box": [
+        1067.008,
+        391.168,
+        1157.12,
+        439.296
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-4",
+      "box": [
+        1073.152,
+        448.512,
+        1167.36,
+        487.424
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-5",
+      "box": [
+        1073.152,
+        615.424,
+        1116.16,
+        630.784
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-6",
+      "box": [
+        1073.152,
+        640.0,
+        1132.544,
+        656.384
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-7",
+      "box": [
+        1073.152,
+        792.576,
+        1116.16,
+        807.936
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-8",
+      "box": [
+        1073.152,
+        817.152,
+        1132.544,
+        832.512
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-9",
+      "box": [
+        1464.32,
+        582.656,
+        1527.808,
+        625.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-10",
+      "box": [
+        1466.368,
+        636.928,
+        1527.808,
+        667.648
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-11",
+      "box": [
+        1294.336,
+        637.952,
+        1394.688,
+        664.576
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-12",
+      "box": [
+        1292.288,
+        675.84,
+        1347.584,
+        721.92
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-13",
+      "box": [
+        1431.552,
+        672.768,
+        1527.808,
+        747.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "region_id": "confirmed-b49e258183a46819-14",
+      "box": [
+        970.752,
+        1000.448,
+        1017.856,
+        1020.928
+      ],
+      "sources": [
+        {
+          "path": "sharedassets4.assets__177.png",
+          "file_sha256": "88b53632405f26f860e1dcebbfe75c908565646ef584d2508c9b5e4f74d0837f",
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "width": 2048,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "Read the handwritten annotations after enlarging the original journal atlas. A date word and several rubbed-out notes remain unresolved. Standalone glyphs and numbers belong to puzzle diagrams.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\da8563780854d73879c63fe74eb9948b2f4435c1896cf6e9313f86fa74f11ccb\\3.png",
+        "package_hash": "97c8930e52c0aaec98f9e7d33a9f04d4c748e75329e7ff3ae53c3a94bcd1de51"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5",
+      "region_id": "confirmed-27428c017a8176be-0",
+      "box": [
+        588.0013,
+        1108.992,
+        650.9978,
+        1148.0064
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets__18.png",
+          "file_sha256": "e0e2fb9b874e99f41303fcfd3aaabd2e13145b753030a2d536ec789b4ae0d808",
+          "image_id": "27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5",
+          "width": 1024,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 18,
+            "name": "atlas0"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "The enlarged tavern sign reads The Lurking Duke. The diagonal angle belongs to the sprite.",
+        "reviewer_type": "conversation_agent",
+        "model_label": "Codex GPT-6",
+        "evidence": "tiered\\agent\\2987d6e0b577581ac9d366f00fb7f6ebf46785aa84670f0c41abfbfe6ab8a299\\20.png",
+        "package_hash": "99ec9a9b4f0f51fc9228559079eba699057208bdd6b6d0b9520a1181623e8cc0"
+      }
+    }
+  ],
+  "scan_hash": "488daee57eca1739948dab736c85190422aa9b868826ea376b483ca1ee82f98c",
+  "plan_hash": "aaf9c067b56e8d93ef7119d82484eb5b35036caf0d00e8961c2d44d6525acb55",
+  "unresolved_image_ids": [
+    "0cdc86e98703d0f26d2a2585fca1c3091b9a861598b30204a4c417cc7b81143b",
+    "42cc60ca15c884824bb573d15e41bfbd4e03cd4eed81290eaea29c19c5c8f663",
+    "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+    "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+    "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+    "f51a9f0570e29bbec2f232d224d4b9a896aa922077f82cb412a9cfc4728c7b3e",
+    "fccd2119702bcf84a2b7dcd2777a1141b8048b8ffe60918abc51a74b93de1605"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}

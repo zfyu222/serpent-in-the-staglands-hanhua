@@ -1,0 +1,522 @@
+{
+  "status": "ready_for_engine_adapter",
+  "mode": "texture",
+  "translation_csv_sha256": "3660159ee82082a7774903f70d6de78d8ee3f04a60421627e3c4ad03adf86afc",
+  "visual_review": {
+    "status": "static_pass"
+  },
+  "entries": [
+    {
+      "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+      "text": "分享",
+      "csv_row": 2,
+      "sources": [
+        {
+          "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 65,
+            "name": "example"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+      "text": "分享",
+      "csv_row": 2,
+      "sources": [
+        {
+          "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+          "provenance": {
+            "asset_file": "resources.assets",
+            "path_id": 81,
+            "name": "TutorialAtlas"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5",
+      "text": "潜伏的公爵",
+      "csv_row": 27,
+      "sources": [
+        {
+          "image_id": "27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5",
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 18,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+      "text": "载入新游戏",
+      "csv_row": 7,
+      "sources": [
+        {
+          "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 29,
+            "name": "MenuArt"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+      "text": "退出游戏",
+      "csv_row": 8,
+      "sources": [
+        {
+          "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 29,
+            "name": "MenuArt"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "text": "北部尖塔之地",
+      "csv_row": 10,
+      "sources": [
+        {
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "text": "通往卡拉提亚诸王国的西行贸易路线",
+      "csv_row": 11,
+      "sources": [
+        {
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "text": "东部帕萨兰花园",
+      "csv_row": 12,
+      "sources": [
+        {
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "text": "鹿原半岛",
+      "csv_row": 13,
+      "sources": [
+        {
+          "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 141,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "当心收割者！",
+      "csv_row": 14,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "水蛭养殖者",
+      "csv_row": 15,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "斑点皮肤",
+      "csv_row": 16,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "搜集来的工具，成群狩猎",
+      "csv_row": 17,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "魔法抗性低",
+      "csv_row": 18,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "神龛",
+      "csv_row": 19,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "奥古斯丁",
+      "csv_row": 20,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "无血之猎：第五次奥德赛",
+      "csv_row": 21,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "西部半岛",
+      "csv_row": 22,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "已发现鹿原墓穴位置",
+      "csv_row": 23,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "数字零？",
+      "csv_row": 24,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "据翡翠梅塔利斯取得的面板描绘而成",
+      "csv_row": 25,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "text": "信号",
+      "csv_row": 26,
+      "sources": [
+        {
+          "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 177,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c",
+      "text": "鹿原之蛇",
+      "csv_row": 4,
+      "sources": [
+        {
+          "image_id": "581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c",
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 22,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed",
+      "text": "鹿原之蛇",
+      "csv_row": 5,
+      "sources": [
+        {
+          "image_id": "a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed",
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 25,
+            "name": "atlas0"
+          }
+        }
+      ]
+    },
+    {
+      "image_id": "8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d",
+      "text": "死亡会在你的血肉上留下印记，献给食腐之神",
+      "csv_row": 9,
+      "sources": [
+        {
+          "image_id": "8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d",
+          "provenance": {
+            "asset_file": "sharedassets4.assets",
+            "path_id": 116,
+            "name": "atlas0"
+          }
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "image_id": "fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237",
+      "path": "images/fb5d874bad909aa714f9435d4b6957d517435c7e505302477a2e83a17ce17237.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "resources.assets",
+        "path_id": 65,
+        "name": "example"
+      },
+      "release_rgba_sha256": "b7664a7e8c973ea26e1b8a18c6cc4ab325840666f7e1bcee4cf9ebe79ab337b9"
+    },
+    {
+      "image_id": "9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d",
+      "path": "images/9fddb6dc3225a00e3b87896c518f9e7322f8fcf9e795e5179ef71dfe6812111d.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "resources.assets",
+        "path_id": 81,
+        "name": "TutorialAtlas"
+      },
+      "release_rgba_sha256": "47e47c79dfa66fbc40ee5ddfa36af791c8956db6132472e4afa9cb648a3ce409"
+    },
+    {
+      "image_id": "27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5",
+      "path": "images/27428c017a8176be92851763e7137198a6da35e9c8d20ba75465a668e5ce76d5.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets5.assets",
+        "path_id": 18,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "1a9719598ec663db7c0b45ed618026413290395b087adafbc4fbcbcb91005820"
+    },
+    {
+      "image_id": "5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186",
+      "path": "images/5ff85d6261f7ce4e2a5867997cbd607fa8540a2cf505fe1f901a49139f98f186.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets0.assets",
+        "path_id": 29,
+        "name": "MenuArt"
+      },
+      "release_rgba_sha256": "7d957f1460fc3285232a71de118d15585425022bb8a60e0054f4ec435c8f0271"
+    },
+    {
+      "image_id": "db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1",
+      "path": "images/db3bdd302d6fef97de84078732ea68388a6a41d8a558e1c15a3f72b8a6651aa1.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets4.assets",
+        "path_id": 141,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "3bd999b5d3907f6a89a8c0d5c352bb022f4970ed200e3323f571167a60810871"
+    },
+    {
+      "image_id": "b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144",
+      "path": "images/b49e258183a46819834156dae443824ab9657a7997f7231ddb1ad6c188d15144.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets4.assets",
+        "path_id": 177,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "79bbd59959dd729b9ce0f05fbc6c293c4ed9da37b20594028744940d1f65dca9"
+    },
+    {
+      "image_id": "581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c",
+      "path": "images/581a44fd8eab91f50ecc84ef8603805144719659a4e4e93dff593da1b4ee609c.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets0.assets",
+        "path_id": 22,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "9ad403cbb997b1188d1201e66796a2816a1bdcf3aa1f745d009d9be6af19d7c6"
+    },
+    {
+      "image_id": "a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed",
+      "path": "images/a1555d489d47cdacb23298b31ae2259455c22cd926c2aaeba150af52d809a2ed.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets0.assets",
+        "path_id": 25,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "5a2b6028fb83eb4aa366c4d534a81c6bfe46ac19b21fba82506ff187deffb643"
+    },
+    {
+      "image_id": "8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d",
+      "path": "images/8a581d2f4809800fe8e993d1ff37603c5af33c9454b6e23baaeea9900e9e237d.png",
+      "visual_evidence": {
+        "decision": {
+          "decision": "pass"
+        }
+      },
+      "release_asset": {
+        "asset_file": "sharedassets4.assets",
+        "path_id": 116,
+        "name": "atlas0"
+      },
+      "release_rgba_sha256": "621b555232caf520d667eba640c7f181d9ea1d1df3a9a156e7b2ec03c618b7aa"
+    }
+  ]
+}

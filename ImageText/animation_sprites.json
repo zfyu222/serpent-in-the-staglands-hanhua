@@ -1,0 +1,3174 @@
+{
+  "schema": 1,
+  "coordinate_origin": "upper-left",
+  "animations": [
+    {
+      "asset_file": "sharedassets0.assets",
+      "texture_path_id": 22,
+      "name": "serpent_anim",
+      "size": [
+        2048,
+        2048
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "box": [
+            0,
+            1803,
+            560,
+            2048
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 1,
+          "box": [
+            560,
+            1803,
+            1120,
+            2048
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 2,
+          "box": [
+            1120,
+            1803,
+            1680,
+            2048
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 3,
+          "box": [
+            1680,
+            1488,
+            1925,
+            2048
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 4,
+          "box": [
+            0,
+            1558,
+            560,
+            1803
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 5,
+          "box": [
+            560,
+            1558,
+            1120,
+            1803
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 6,
+          "box": [
+            1120,
+            1558,
+            1680,
+            1803
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 7,
+          "box": [
+            0,
+            998,
+            245,
+            1558
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 8,
+          "box": [
+            0,
+            438,
+            245,
+            998
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 9,
+          "box": [
+            0,
+            193,
+            560,
+            438
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 10,
+          "box": [
+            245,
+            998,
+            490,
+            1558
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 11,
+          "box": [
+            245,
+            438,
+            490,
+            998
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 12,
+          "box": [
+            490,
+            998,
+            735,
+            1558
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 13,
+          "box": [
+            490,
+            438,
+            735,
+            998
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 14,
+          "box": [
+            560,
+            193,
+            1120,
+            438
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 15,
+          "box": [
+            1120,
+            1313,
+            1680,
+            1558
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 16,
+          "box": [
+            735,
+            998,
+            980,
+            1558
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 17,
+          "box": [
+            1680,
+            928,
+            1925,
+            1488
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 18,
+          "box": [
+            735,
+            438,
+            980,
+            998
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 19,
+          "box": [
+            980,
+            683,
+            1540,
+            928
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        },
+        {
+          "frame": 20,
+          "box": [
+            980,
+            438,
+            1540,
+            683
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 90
+        }
+      ]
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "texture_path_id": 25,
+      "name": "Intro_SerpentText",
+      "size": [
+        2048,
+        4096
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "box": [
+            1002,
+            3988,
+            1236,
+            4096
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 1,
+          "box": [
+            1236,
+            3988,
+            1470,
+            4096
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 2,
+          "box": [
+            1470,
+            3988,
+            1704,
+            4096
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 3,
+          "box": [
+            1704,
+            3988,
+            1938,
+            4096
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 4,
+          "box": [
+            1938,
+            3862,
+            2046,
+            4096
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 5,
+          "box": [
+            1002,
+            3880,
+            1236,
+            3988
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 6,
+          "box": [
+            826,
+            3707,
+            934,
+            3941
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 7,
+          "box": [
+            586,
+            3830,
+            820,
+            3938
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 8,
+          "box": [
+            586,
+            3722,
+            820,
+            3830
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 9,
+          "box": [
+            0,
+            3648,
+            234,
+            3756
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 10,
+          "box": [
+            234,
+            3648,
+            468,
+            3756
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 11,
+          "box": [
+            468,
+            3522,
+            576,
+            3756
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 12,
+          "box": [
+            576,
+            3614,
+            810,
+            3722
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 13,
+          "box": [
+            0,
+            3540,
+            234,
+            3648
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 14,
+          "box": [
+            234,
+            3540,
+            468,
+            3648
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 15,
+          "box": [
+            0,
+            3432,
+            234,
+            3540
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 16,
+          "box": [
+            234,
+            3432,
+            468,
+            3540
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 17,
+          "box": [
+            1236,
+            3880,
+            1470,
+            3988
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 18,
+          "box": [
+            1470,
+            3880,
+            1704,
+            3988
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 19,
+          "box": [
+            1704,
+            3880,
+            1938,
+            3988
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 20,
+          "box": [
+            934,
+            3772,
+            1168,
+            3880
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 21,
+          "box": [
+            1168,
+            3772,
+            1402,
+            3880
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 22,
+          "box": [
+            1402,
+            3772,
+            1636,
+            3880
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 23,
+          "box": [
+            1636,
+            3772,
+            1870,
+            3880
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 24,
+          "box": [
+            1870,
+            3628,
+            1978,
+            3862
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 25,
+          "box": [
+            934,
+            3664,
+            1168,
+            3772
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 26,
+          "box": [
+            810,
+            3473,
+            918,
+            3707
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 27,
+          "box": [
+            576,
+            3506,
+            810,
+            3614
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 28,
+          "box": [
+            468,
+            3288,
+            576,
+            3522
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 29,
+          "box": [
+            576,
+            3398,
+            810,
+            3506
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 30,
+          "box": [
+            0,
+            3324,
+            234,
+            3432
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 31,
+          "box": [
+            234,
+            3324,
+            468,
+            3432
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 32,
+          "box": [
+            0,
+            3216,
+            234,
+            3324
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 33,
+          "box": [
+            234,
+            3216,
+            468,
+            3324
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 34,
+          "box": [
+            1168,
+            3664,
+            1402,
+            3772
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 35,
+          "box": [
+            1402,
+            3664,
+            1636,
+            3772
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 36,
+          "box": [
+            1636,
+            3664,
+            1870,
+            3772
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 37,
+          "box": [
+            918,
+            3556,
+            1152,
+            3664
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 38,
+          "box": [
+            1152,
+            3556,
+            1386,
+            3664
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 39,
+          "box": [
+            1386,
+            3556,
+            1620,
+            3664
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 40,
+          "box": [
+            1620,
+            3556,
+            1854,
+            3664
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 41,
+          "box": [
+            1854,
+            3394,
+            1962,
+            3628
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 42,
+          "box": [
+            918,
+            3448,
+            1152,
+            3556
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 43,
+          "box": [
+            810,
+            3239,
+            918,
+            3473
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 44,
+          "box": [
+            576,
+            3290,
+            810,
+            3398
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 45,
+          "box": [
+            576,
+            3182,
+            810,
+            3290
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 46,
+          "box": [
+            468,
+            3054,
+            576,
+            3288
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 47,
+          "box": [
+            0,
+            3108,
+            234,
+            3216
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 48,
+          "box": [
+            234,
+            3108,
+            468,
+            3216
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 49,
+          "box": [
+            0,
+            3000,
+            234,
+            3108
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 50,
+          "box": [
+            234,
+            3000,
+            468,
+            3108
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 51,
+          "box": [
+            1152,
+            3448,
+            1386,
+            3556
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 52,
+          "box": [
+            1386,
+            3448,
+            1620,
+            3556
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 53,
+          "box": [
+            1620,
+            3448,
+            1854,
+            3556
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 54,
+          "box": [
+            918,
+            3340,
+            1152,
+            3448
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 55,
+          "box": [
+            1152,
+            3340,
+            1386,
+            3448
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 56,
+          "box": [
+            1386,
+            3340,
+            1620,
+            3448
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 57,
+          "box": [
+            1620,
+            3340,
+            1854,
+            3448
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 58,
+          "box": [
+            1854,
+            3160,
+            1962,
+            3394
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 59,
+          "box": [
+            918,
+            3232,
+            1152,
+            3340
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 60,
+          "box": [
+            810,
+            3005,
+            918,
+            3239
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 61,
+          "box": [
+            576,
+            3074,
+            810,
+            3182
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 62,
+          "box": [
+            576,
+            2966,
+            810,
+            3074
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 63,
+          "box": [
+            468,
+            2820,
+            576,
+            3054
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 64,
+          "box": [
+            0,
+            2892,
+            234,
+            3000
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 65,
+          "box": [
+            234,
+            2892,
+            468,
+            3000
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 66,
+          "box": [
+            0,
+            2784,
+            234,
+            2892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 67,
+          "box": [
+            234,
+            2784,
+            468,
+            2892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 68,
+          "box": [
+            1152,
+            3232,
+            1386,
+            3340
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 69,
+          "box": [
+            1386,
+            3232,
+            1620,
+            3340
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 70,
+          "box": [
+            1620,
+            3232,
+            1854,
+            3340
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 71,
+          "box": [
+            918,
+            3124,
+            1152,
+            3232
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 72,
+          "box": [
+            1152,
+            3124,
+            1386,
+            3232
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 73,
+          "box": [
+            1386,
+            3124,
+            1620,
+            3232
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 74,
+          "box": [
+            1620,
+            3124,
+            1854,
+            3232
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 75,
+          "box": [
+            1854,
+            2926,
+            1962,
+            3160
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 76,
+          "box": [
+            918,
+            3016,
+            1152,
+            3124
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 77,
+          "box": [
+            1152,
+            3016,
+            1386,
+            3124
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 78,
+          "box": [
+            1386,
+            3016,
+            1620,
+            3124
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 79,
+          "box": [
+            1620,
+            3016,
+            1854,
+            3124
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 80,
+          "box": [
+            918,
+            2908,
+            1152,
+            3016
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 81,
+          "box": [
+            810,
+            2771,
+            918,
+            3005
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 82,
+          "box": [
+            576,
+            2858,
+            810,
+            2966
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 83,
+          "box": [
+            576,
+            2750,
+            810,
+            2858
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 84,
+          "box": [
+            468,
+            2586,
+            576,
+            2820
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 85,
+          "box": [
+            0,
+            2676,
+            234,
+            2784
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 86,
+          "box": [
+            234,
+            2676,
+            468,
+            2784
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 87,
+          "box": [
+            0,
+            2568,
+            234,
+            2676
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 88,
+          "box": [
+            234,
+            2568,
+            468,
+            2676
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 89,
+          "box": [
+            1152,
+            2908,
+            1386,
+            3016
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 90,
+          "box": [
+            1386,
+            2908,
+            1620,
+            3016
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 91,
+          "box": [
+            1620,
+            2908,
+            1854,
+            3016
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 92,
+          "box": [
+            1854,
+            2692,
+            1962,
+            2926
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 93,
+          "box": [
+            918,
+            2800,
+            1152,
+            2908
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 94,
+          "box": [
+            1152,
+            2800,
+            1386,
+            2908
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 95,
+          "box": [
+            1386,
+            2800,
+            1620,
+            2908
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 96,
+          "box": [
+            1620,
+            2800,
+            1854,
+            2908
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 97,
+          "box": [
+            918,
+            2692,
+            1152,
+            2800
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 98,
+          "box": [
+            810,
+            2537,
+            918,
+            2771
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 99,
+          "box": [
+            576,
+            2642,
+            810,
+            2750
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 100,
+          "box": [
+            576,
+            2534,
+            810,
+            2642
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 101,
+          "box": [
+            468,
+            2352,
+            576,
+            2586
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 102,
+          "box": [
+            0,
+            2460,
+            234,
+            2568
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 103,
+          "box": [
+            234,
+            2460,
+            468,
+            2568
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 104,
+          "box": [
+            0,
+            2352,
+            234,
+            2460
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 105,
+          "box": [
+            234,
+            2352,
+            468,
+            2460
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 106,
+          "box": [
+            1152,
+            2692,
+            1386,
+            2800
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 107,
+          "box": [
+            1386,
+            2692,
+            1620,
+            2800
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 108,
+          "box": [
+            1620,
+            2692,
+            1854,
+            2800
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 109,
+          "box": [
+            918,
+            2584,
+            1152,
+            2692
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 110,
+          "box": [
+            1152,
+            2584,
+            1386,
+            2692
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 111,
+          "box": [
+            1386,
+            2584,
+            1620,
+            2692
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 112,
+          "box": [
+            1620,
+            2584,
+            1854,
+            2692
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 113,
+          "box": [
+            1854,
+            2458,
+            1962,
+            2692
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 114,
+          "box": [
+            918,
+            2476,
+            1152,
+            2584
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 115,
+          "box": [
+            810,
+            2303,
+            918,
+            2537
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 116,
+          "box": [
+            576,
+            2426,
+            810,
+            2534
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 117,
+          "box": [
+            576,
+            2318,
+            810,
+            2426
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 118,
+          "box": [
+            0,
+            2244,
+            234,
+            2352
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 119,
+          "box": [
+            234,
+            2244,
+            468,
+            2352
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 120,
+          "box": [
+            468,
+            2118,
+            576,
+            2352
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 121,
+          "box": [
+            576,
+            2210,
+            810,
+            2318
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 122,
+          "box": [
+            0,
+            2136,
+            234,
+            2244
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 123,
+          "box": [
+            234,
+            2136,
+            468,
+            2244
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 124,
+          "box": [
+            0,
+            2028,
+            234,
+            2136
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 125,
+          "box": [
+            234,
+            2028,
+            468,
+            2136
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 126,
+          "box": [
+            1152,
+            2476,
+            1386,
+            2584
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 127,
+          "box": [
+            1386,
+            2476,
+            1620,
+            2584
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 128,
+          "box": [
+            1620,
+            2476,
+            1854,
+            2584
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 129,
+          "box": [
+            918,
+            2368,
+            1152,
+            2476
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 130,
+          "box": [
+            1152,
+            2368,
+            1386,
+            2476
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 131,
+          "box": [
+            1386,
+            2368,
+            1620,
+            2476
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 132,
+          "box": [
+            1620,
+            2368,
+            1854,
+            2476
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 133,
+          "box": [
+            1854,
+            2224,
+            1962,
+            2458
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 134,
+          "box": [
+            918,
+            2260,
+            1152,
+            2368
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 135,
+          "box": [
+            810,
+            2069,
+            918,
+            2303
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 136,
+          "box": [
+            576,
+            2102,
+            810,
+            2210
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 137,
+          "box": [
+            468,
+            1884,
+            576,
+            2118
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 138,
+          "box": [
+            576,
+            1994,
+            810,
+            2102
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 139,
+          "box": [
+            0,
+            1920,
+            234,
+            2028
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 140,
+          "box": [
+            234,
+            1920,
+            468,
+            2028
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 141,
+          "box": [
+            0,
+            1812,
+            234,
+            1920
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 142,
+          "box": [
+            234,
+            1812,
+            468,
+            1920
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 143,
+          "box": [
+            1152,
+            2260,
+            1386,
+            2368
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 144,
+          "box": [
+            1386,
+            2260,
+            1620,
+            2368
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 145,
+          "box": [
+            1620,
+            2260,
+            1854,
+            2368
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 146,
+          "box": [
+            918,
+            2152,
+            1152,
+            2260
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 147,
+          "box": [
+            1152,
+            2152,
+            1386,
+            2260
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 148,
+          "box": [
+            1386,
+            2152,
+            1620,
+            2260
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 149,
+          "box": [
+            1620,
+            2152,
+            1854,
+            2260
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 150,
+          "box": [
+            1854,
+            1990,
+            1962,
+            2224
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 151,
+          "box": [
+            918,
+            2044,
+            1152,
+            2152
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 152,
+          "box": [
+            810,
+            1835,
+            918,
+            2069
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 153,
+          "box": [
+            576,
+            1886,
+            810,
+            1994
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 154,
+          "box": [
+            576,
+            1778,
+            810,
+            1886
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 155,
+          "box": [
+            468,
+            1650,
+            576,
+            1884
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 156,
+          "box": [
+            0,
+            1704,
+            234,
+            1812
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 157,
+          "box": [
+            234,
+            1704,
+            468,
+            1812
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 158,
+          "box": [
+            0,
+            1596,
+            234,
+            1704
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 159,
+          "box": [
+            234,
+            1596,
+            468,
+            1704
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 160,
+          "box": [
+            1152,
+            2044,
+            1386,
+            2152
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 161,
+          "box": [
+            1386,
+            2044,
+            1620,
+            2152
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 162,
+          "box": [
+            1620,
+            2044,
+            1854,
+            2152
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 163,
+          "box": [
+            918,
+            1936,
+            1152,
+            2044
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 164,
+          "box": [
+            1152,
+            1936,
+            1386,
+            2044
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 165,
+          "box": [
+            1386,
+            1936,
+            1620,
+            2044
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 166,
+          "box": [
+            1620,
+            1936,
+            1854,
+            2044
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 167,
+          "box": [
+            1854,
+            1756,
+            1962,
+            1990
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 168,
+          "box": [
+            918,
+            1828,
+            1152,
+            1936
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 169,
+          "box": [
+            810,
+            1601,
+            918,
+            1835
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 170,
+          "box": [
+            576,
+            1670,
+            810,
+            1778
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 171,
+          "box": [
+            576,
+            1562,
+            810,
+            1670
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 172,
+          "box": [
+            468,
+            1416,
+            576,
+            1650
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 173,
+          "box": [
+            0,
+            1488,
+            234,
+            1596
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 174,
+          "box": [
+            234,
+            1488,
+            468,
+            1596
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 175,
+          "box": [
+            0,
+            1380,
+            234,
+            1488
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 176,
+          "box": [
+            234,
+            1380,
+            468,
+            1488
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 177,
+          "box": [
+            1152,
+            1828,
+            1386,
+            1936
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 178,
+          "box": [
+            1386,
+            1828,
+            1620,
+            1936
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        },
+        {
+          "frame": 179,
+          "box": [
+            1620,
+            1828,
+            1854,
+            1936
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 89
+        }
+      ]
+    },
+    {
+      "asset_file": "sharedassets4.assets",
+      "texture_path_id": 116,
+      "name": "Pixel_Vol_DeathText_SS",
+      "size": [
+        1024,
+        1024
+      ],
+      "frames": [
+        {
+          "frame": 0,
+          "box": [
+            266,
+            827,
+            383,
+            892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 1,
+          "box": [
+            383,
+            827,
+            500,
+            892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 2,
+          "box": [
+            500,
+            827,
+            617,
+            892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 3,
+          "box": [
+            617,
+            827,
+            734,
+            892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 4,
+          "box": [
+            734,
+            827,
+            851,
+            892
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 5,
+          "box": [
+            851,
+            766,
+            968,
+            831
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 6,
+          "box": [
+            266,
+            762,
+            383,
+            827
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 7,
+          "box": [
+            134,
+            737,
+            251,
+            802
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 8,
+          "box": [
+            0,
+            695,
+            117,
+            760
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 9,
+          "box": [
+            383,
+            762,
+            500,
+            827
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 10,
+          "box": [
+            500,
+            762,
+            617,
+            827
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 11,
+          "box": [
+            617,
+            762,
+            734,
+            827
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 12,
+          "box": [
+            734,
+            762,
+            851,
+            827
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 13,
+          "box": [
+            851,
+            701,
+            968,
+            766
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 14,
+          "box": [
+            251,
+            697,
+            368,
+            762
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 15,
+          "box": [
+            117,
+            672,
+            234,
+            737
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 16,
+          "box": [
+            0,
+            630,
+            117,
+            695
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 17,
+          "box": [
+            368,
+            697,
+            485,
+            762
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 18,
+          "box": [
+            485,
+            697,
+            602,
+            762
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 19,
+          "box": [
+            602,
+            697,
+            719,
+            762
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 20,
+          "box": [
+            719,
+            697,
+            836,
+            762
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 21,
+          "box": [
+            836,
+            636,
+            953,
+            701
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 22,
+          "box": [
+            953,
+            582,
+            1018,
+            699
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 23,
+          "box": [
+            234,
+            632,
+            351,
+            697
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 24,
+          "box": [
+            117,
+            607,
+            234,
+            672
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 25,
+          "box": [
+            0,
+            565,
+            117,
+            630
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 26,
+          "box": [
+            351,
+            632,
+            468,
+            697
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 27,
+          "box": [
+            468,
+            632,
+            585,
+            697
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 28,
+          "box": [
+            585,
+            632,
+            702,
+            697
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 29,
+          "box": [
+            702,
+            632,
+            819,
+            697
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 30,
+          "box": [
+            819,
+            571,
+            936,
+            636
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 31,
+          "box": [
+            936,
+            465,
+            1001,
+            582
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 32,
+          "box": [
+            234,
+            567,
+            351,
+            632
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 33,
+          "box": [
+            117,
+            542,
+            234,
+            607
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 34,
+          "box": [
+            0,
+            500,
+            117,
+            565
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 35,
+          "box": [
+            351,
+            567,
+            468,
+            632
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 36,
+          "box": [
+            468,
+            567,
+            585,
+            632
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 37,
+          "box": [
+            585,
+            567,
+            702,
+            632
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 38,
+          "box": [
+            702,
+            567,
+            819,
+            632
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 39,
+          "box": [
+            819,
+            506,
+            936,
+            571
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 40,
+          "box": [
+            234,
+            450,
+            299,
+            567
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 41,
+          "box": [
+            117,
+            477,
+            234,
+            542
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 42,
+          "box": [
+            0,
+            435,
+            117,
+            500
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 43,
+          "box": [
+            117,
+            412,
+            234,
+            477
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 44,
+          "box": [
+            0,
+            370,
+            117,
+            435
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 45,
+          "box": [
+            299,
+            502,
+            416,
+            567
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 46,
+          "box": [
+            416,
+            502,
+            533,
+            567
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 47,
+          "box": [
+            533,
+            502,
+            650,
+            567
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 48,
+          "box": [
+            650,
+            502,
+            767,
+            567
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 49,
+          "box": [
+            767,
+            441,
+            884,
+            506
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 50,
+          "box": [
+            884,
+            400,
+            1001,
+            465
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 51,
+          "box": [
+            299,
+            437,
+            416,
+            502
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 52,
+          "box": [
+            234,
+            333,
+            299,
+            450
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 53,
+          "box": [
+            117,
+            347,
+            234,
+            412
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 54,
+          "box": [
+            0,
+            305,
+            117,
+            370
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 55,
+          "box": [
+            117,
+            282,
+            234,
+            347
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 56,
+          "box": [
+            0,
+            240,
+            117,
+            305
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 57,
+          "box": [
+            416,
+            437,
+            533,
+            502
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 58,
+          "box": [
+            533,
+            437,
+            650,
+            502
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 59,
+          "box": [
+            650,
+            437,
+            767,
+            502
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 60,
+          "box": [
+            767,
+            376,
+            884,
+            441
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 61,
+          "box": [
+            884,
+            335,
+            1001,
+            400
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 62,
+          "box": [
+            299,
+            320,
+            364,
+            437
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 63,
+          "box": [
+            234,
+            216,
+            299,
+            333
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 64,
+          "box": [
+            117,
+            217,
+            234,
+            282
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 65,
+          "box": [
+            0,
+            175,
+            117,
+            240
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 66,
+          "box": [
+            117,
+            152,
+            234,
+            217
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 67,
+          "box": [
+            0,
+            110,
+            117,
+            175
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 68,
+          "box": [
+            0,
+            45,
+            117,
+            110
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 69,
+          "box": [
+            117,
+            35,
+            182,
+            152
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 70,
+          "box": [
+            182,
+            35,
+            247,
+            152
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 71,
+          "box": [
+            299,
+            255,
+            416,
+            320
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 72,
+          "box": [
+            364,
+            320,
+            429,
+            437
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 73,
+          "box": [
+            247,
+            42,
+            312,
+            159
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 74,
+          "box": [
+            312,
+            42,
+            377,
+            159
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 75,
+          "box": [
+            366,
+            190,
+            483,
+            255
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 76,
+          "box": [
+            416,
+            255,
+            533,
+            320
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 77,
+          "box": [
+            429,
+            320,
+            494,
+            437
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 78,
+          "box": [
+            494,
+            320,
+            559,
+            437
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 79,
+          "box": [
+            559,
+            372,
+            676,
+            437
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 80,
+          "box": [
+            676,
+            320,
+            741,
+            437
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 81,
+          "box": [
+            559,
+            307,
+            676,
+            372
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 82,
+          "box": [
+            741,
+            311,
+            858,
+            376
+          ],
+          "tk2d_flipped": 0,
+          "collection_path_id": 8901
+        },
+        {
+          "frame": 83,
+          "box": [
+            676,
+            203,
+            741,
+            320
+          ],
+          "tk2d_flipped": 1,
+          "collection_path_id": 8901
+        }
+      ]
+    }
+  ]
+}

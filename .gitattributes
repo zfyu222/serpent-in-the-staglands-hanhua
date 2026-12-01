@@ -1,0 +1,3 @@
+# The occurrence mapping binds the exact CSV bytes, including record terminators.
+/*_text.csv -text
+/*_text_translated.csv -text
