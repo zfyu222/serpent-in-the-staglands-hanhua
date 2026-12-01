@@ -15,7 +15,12 @@ function Resolve-Contained([string]$Relative) {
 }
 
 function Get-Digest([string]$Path) {
-    if ([IO.File]::Exists($Path)) { return (Get-FileHash -LiteralPath $Path -Algorithm SHA256).Hash.ToLowerInvariant() }
+    if ([IO.File]::Exists($Path)) {
+        $stream = [IO.File]::OpenRead($Path)
+        $algorithm = [Security.Cryptography.SHA256]::Create()
+        try { return ([BitConverter]::ToString($algorithm.ComputeHash($stream))).Replace('-', '').ToLowerInvariant() }
+        finally { $stream.Dispose(); $algorithm.Dispose() }
+    }
 }
 
 $stage = $null
