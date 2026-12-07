@@ -1,4 +1,4 @@
-# 《鹿原之蛇》简体中文汉化
+# 《斯塔格兰的蛇蝎》简体中文汉化
 
 [下载补丁](https://github.com/zfyu222/serpent-in-the-staglands-hanhua/releases/) · [问题反馈](https://github.com/zfyu222/serpent-in-the-staglands-hanhua/issues)
 
