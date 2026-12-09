@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp"><HintPath>$(LabelBuildDirectory)/Assembly-CSharp.dll</HintPath></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(UnityManagedDirectory)/UnityEngine.dll</HintPath></Reference>
+    <Reference Include="PlayMaker"><HintPath>$(UnityManagedDirectory)/PlayMaker.dll</HintPath></Reference>
+    <Reference Include="Staglands.ChineseLabels"><HintPath>$(LabelBuildDirectory)/Staglands.ChineseLabels.dll</HintPath></Reference>
+  </ItemGroup>
+</Project>

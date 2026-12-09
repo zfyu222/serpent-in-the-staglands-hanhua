@@ -1,0 +1,90 @@
+[
+  {
+    "source": "When you level up you will see two skill points and two stat points in your character sheet.",
+    "translation": "升到新等级时，角色面板会显示你获得的 2 点技能点和 2 点属性点。"
+  },
+  {
+    "source": "Points in Intelligence or Occult, or both, unlock new grades in your Spell Book. Points in Dexterity or Strength, or both, unlock new grades in your War Book. ",
+    "translation": "投入智力或神秘学（也可以两者兼顾）的属性点，可解锁法术书的新等级；投入灵巧或力量（也可以两者兼顾）的属性点，则可解锁战技书的新等级。"
+  },
+  {
+    "source": "Health potions and reviving foods cannot be consumed while paused. Once eaten or drunk, they heal you at small increments at a time. ",
+    "translation": "暂停时无法使用治疗药水或复活食物。食用或饮用后，它们会分几次少量恢复生命值。"
+  },
+  {
+    "source": "If you are poisoned, you might cure yourself with a potion or a spell. ",
+    "translation": "中毒时，可以用药水或法术为自己解毒。"
+  },
+  {
+    "source": "Those with the Woodwise aptitude might lay several traps down at once. If you try to lay a trap without the skill to do so, it will return to your inventory. ",
+    "translation": "拥有林野学识资质的人可以一次布下多个陷阱。若你没有布置陷阱所需的技能，陷阱会退回到你的背包。"
+  },
+  {
+    "source": "There are many types of summoning horns, and they will draw different creatures to your command. ",
+    "translation": "召唤号角有许多种，能召来不同的生物听你差遣。"
+  },
+  {
+    "source": "Counselors will open up to those of noble birth, and share knowledge that they would not give to a peasant. ",
+    "translation": "议事官会向出身高贵的人敞开心扉，分享他们不会告诉平民的知识。"
+  },
+  {
+    "source": "You can assign hotkeys to spells for each party member for faster spell casting. ",
+    "translation": "你可以为队伍中的每名成员给法术设置快捷键，以便更快施法。"
+  },
+  {
+    "source": "When your inventory is full, you can leave items on the ground. They will be there when you return. ",
+    "translation": "背包满了，可以把物品留在地上。等你回来时，它们还会在那里。"
+  },
+  {
+    "source": "To brew potions with the Herbology aptitude, you will need an Herb Kit and brewing pouches. ",
+    "translation": "要用草药学资质酿制药水，你需要草药工具包和酿造袋。"
+  },
+  {
+    "source": "Click on glowing objects to learn more about them. Some objects will reveal more information when clicked on with the correct aptitude cursor.",
+    "translation": "点击发光的物件可了解更多信息。有些物件只有用正确的资质光标点击，才会显示更多信息。"
+  },
+  {
+    "source": "Arbiters are aware of the dangers of the wilds nearby, and will share their knowledge with a curious traveler. ",
+    "translation": "仲裁官熟知附近荒野的危险，也愿意向好奇的旅人分享他们的见闻。"
+  },
+  {
+    "source": "Some creatures might be fiercer at night than during the day. ",
+    "translation": "有些生物夜间可能比白天更加凶猛。"
+  },
+  {
+    "source": "Utilize your spell library and aptitude skills to change the tide of any combat encounter to your favor. ",
+    "translation": "善用法术库和资质技能，就能在任何战斗中扭转局势，占据上风。"
+  },
+  {
+    "source": "Death's reach can grasp careless gods as easily as mortals, especially those stuck in a mortal body.",
+    "translation": "死亡的魔爪同样会攫住疏忽大意的神祇与凡人，尤其是那些困在凡人躯体中的神祇。"
+  },
+  {
+    "source": "The actions of the Moon Lord have repercussions for the Staglands, and will follow you on your journey. ",
+    "translation": "月之领主的所作所为会给鹿原带来影响，也会在你的旅途中如影随形。"
+  },
+  {
+    "source": "It is a splendid season of sorcery and spell weaving in Vol in amnw 1235, making even harsh lands like the Staglands habitable and fruitful. ",
+    "translation": "在沃尔的 amnw 1235 年，正值巫术与编织法术的繁盛时期，就连鹿原这样严酷的土地也变得宜居且物产丰饶。"
+  },
+  {
+    "source": "Runic magic is an old art that involves inscribing magical runes with varying ingredients into objects, quite different than sorcery and casting spells.  ",
+    "translation": "符文魔法是一门古老技艺，要将魔法符文与各种材料一同刻入物件；它与巫术和施放法术截然不同。"
+  },
+  {
+    "source": "The craftsmen of Rumin and Corem are known for their rare but powerful magic wares. ",
+    "translation": "鲁明和科雷姆的工匠以制作稀有而强大的魔法器物闻名。"
+  },
+  {
+    "source": "Great foes can be successfully challenged with the use of Aptitudes. Cursing, laying traps or commanding will give the advantage to a weaker party. ",
+    "translation": "运用资质便能挑战强敌。诅咒、布置陷阱或指挥作战，都能让弱势的一方占得先机。"
+  },
+  {
+    "source": "Cafera is a warm drink commonly found in the western realm of Vol, sometimes enhanced with ground nuts, butter or alcohol to make a calming, earthy beverage. ",
+    "translation": "卡费拉是沃尔西部常见的一种热饮，有时会加入坚果粉、黄油或酒，调成一种令人平静、带着大地气息的饮品。"
+  },
+  {
+    "source": "AI can be set to aggressive, passive, or off. This will influence how your party finds new targets and responds to attacks.",
+    "translation": "AI 可设为主动、被动或关闭。这会影响队伍如何寻找新目标，以及如何应对攻击。"
+  }
+]

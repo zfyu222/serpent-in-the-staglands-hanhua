@@ -1,0 +1,1586 @@
+[
+  {
+    "file": "level10",
+    "path_id": 26469,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "These flowers indicate a trapped fairy.",
+    "translation": "这些花说明有仙灵被困在这里。"
+  },
+  {
+    "file": "level10",
+    "path_id": 26469,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A ring of purple flowers suspiciously emitting a lot of fauna.",
+    "translation": "一圈紫色花朵可疑地散发出大量动物。"
+  },
+  {
+    "file": "level13",
+    "path_id": 35254,
+    "index": 26,
+    "name": "~Quip Text No Aptitude",
+    "source": "A broken wheel",
+    "translation": "一只破损的车轮。"
+  },
+  {
+    "file": "level13",
+    "path_id": 36321,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The water in the only well in town smells rank, you might be safer opting for ale",
+    "translation": "镇上唯一一口井里的水散发着恶臭，喝麦酒也许更安全。"
+  },
+  {
+    "file": "level13",
+    "path_id": 37091,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "A dead body.",
+    "translation": "一具尸体。"
+  },
+  {
+    "file": "level13",
+    "path_id": 39977,
+    "index": 26,
+    "name": "~Quip Text No Aptitude",
+    "source": "A broken wheel",
+    "translation": "一只破损的车轮。"
+  },
+  {
+    "file": "level13",
+    "path_id": 40358,
+    "index": 26,
+    "name": "~Quip Text No Aptitude",
+    "source": "A broken wheel",
+    "translation": "一只破损的车轮。"
+  },
+  {
+    "file": "level14",
+    "path_id": 24727,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Like the rest of this house, this cellar appears to be unfinished.",
+    "translation": "和这栋房子的其他部分一样，这间地窖似乎也没完工。"
+  },
+  {
+    "file": "level15",
+    "path_id": 19202,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rotting bounty board, possibly stolen from the constable in Lumen Targ",
+    "translation": "一块腐朽的悬赏告示板，可能是从卢门塔格的治安官那里偷来的。"
+  },
+  {
+    "file": "level15",
+    "path_id": 20105,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This corpse has been mangled beyond recognition.",
+    "translation": "这具尸体已被毁得面目全非。"
+  },
+  {
+    "file": "level16",
+    "path_id": 24672,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The unconscious and battered body of the wheelwright lays on the floor of the cell, and bloody bandage wrapped around his mutilated face.",
+    "translation": "车轮匠昏迷不醒，浑身是伤，躺在牢房地板上；一条血淋淋的绷带缠着他毁容的脸。"
+  },
+  {
+    "file": "level17",
+    "path_id": 38498,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Vlad\n\nDied in the great fire of XXI. May his tormented soul find peace with the carrion god.",
+    "translation": "弗拉德\n\n死于二十一年那场大火。愿他饱受折磨的灵魂能在食腐之神身边安息。"
+  },
+  {
+    "file": "level17",
+    "path_id": 38655,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Iolanda\n\nMay her bones rest as peacefully as her mouth never did",
+    "translation": "约兰达\n\n愿她的尸骨得以安息，就像她生前从未安静过的嘴巴一样。"
+  },
+  {
+    "file": "level17",
+    "path_id": 40082,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已经风化碎裂，字迹无法辨认。"
+  },
+  {
+    "file": "level17",
+    "path_id": 47023,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已经风化碎裂，字迹无法辨认。"
+  },
+  {
+    "file": "level17",
+    "path_id": 47125,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已经风化碎裂，字迹无法辨认。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7284,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7344,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7513,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7532,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7533,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7582,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7680,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7777,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 7931,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8007,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8104,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8286,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8672,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8762,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8844,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8849,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8948,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8977,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8984,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 8997,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level23",
+    "path_id": 9099,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "This entrance seems to be flooded.",
+    "translation": "这个入口似乎被水淹了。"
+  },
+  {
+    "file": "level23",
+    "path_id": 9118,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The body on the ground looks like it died of a flesh corruption, enormous welts crusted with dried blood cover the Native's face and hands.",
+    "translation": "地上的尸体看起来死于血肉腐化；原住民脸上和手上布满巨大的肿包，上面结着干涸的血痂。"
+  },
+  {
+    "file": "level24",
+    "path_id": 26423,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rune on a tablet next to the door.",
+    "translation": "门旁石板上刻着一道符文。"
+  },
+  {
+    "file": "level24",
+    "path_id": 26980,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "Constructed by the Natives and littered throughout nearby forests, these totems mark a meeting point.",
+    "translation": "这些图腾由原住民建造，散布在附近的森林里，标记着一处会面地点。"
+  },
+  {
+    "file": "level24",
+    "path_id": 26980,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A statue depicting a bat-like figure.\n\n",
+    "translation": "一尊描绘蝙蝠状身影的雕像。\n\n"
+  },
+  {
+    "file": "level24",
+    "path_id": 27009,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rune on a tablet next to the door.",
+    "translation": "门旁石板上刻着一道符文。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27175,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "This crank is no longer useable.",
+    "translation": "这个曲柄已经不能用了。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27237,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rune on a tablet next to the door.",
+    "translation": "门旁石板上刻着一道符文。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27471,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "The corpse of a long-dead woman lies undisturbed on the rocky floor, but the pools of blood around her slashed wrists leave little question of the cause of death.",
+    "translation": "一名早已死去的女子躺在岩石地面上，尸身无人动过；但她被割开的手腕周围积着血泊，死因已不言自明。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27604,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here rests Adela, daughter of the god of portals. Her bright life caught in an eternal eclipse. ",
+    "translation": "此处安息着阿德拉，传送之神的女儿。她璀璨的一生，陷入永恒的日蚀。 "
+  },
+  {
+    "file": "level24",
+    "path_id": 27692,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The mechanism looks complicated at first glance, but as you examine the gears you see that the three wheels inside look like they could be easily rotated with a crank.",
+    "translation": "乍看之下，这套机关十分复杂；但仔细查看齿轮后，你发现里面的三个轮子似乎很容易就能用曲柄转动。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27720,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "A grid of runes is etched into the wall.",
+    "translation": "墙上刻着一片符文方阵。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27721,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rune on a tablet next to the door.",
+    "translation": "门旁石板上刻着一道符文。"
+  },
+  {
+    "file": "level24",
+    "path_id": 27794,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A rune on a tablet next to the door.",
+    "translation": "门旁石板上刻着一道符文。"
+  },
+  {
+    "file": "level25",
+    "path_id": 8387,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A grid of runes is etched into the wall, although some seem to be missing.",
+    "translation": "墙上刻着一片符文方阵，不过似乎有些符文已经缺失。"
+  },
+  {
+    "file": "level26",
+    "path_id": 5598,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A complete grid of runes is etched into the wall.",
+    "translation": "墙上刻着一整幅符文阵。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3491,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3491,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3523,
+    "index": 30,
+    "name": "~Quip Text Aptitude",
+    "source": "The open page reveals a rambling poem penned in the glyphs of the native language, and you able to translate the words, \"I hate the light, I scorn the light, I fear the light!\"",
+    "translation": "摊开的书页上是一首用当地文字写成的冗长诗歌。你能读懂其中的句子：“我恨光明，我蔑视光明，我畏惧光明！”"
+  },
+  {
+    "file": "level27",
+    "path_id": 3523,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "You cannot translate the glyphs on this page, but are intrigued by the sketch of the moon radiating an intense light over the pedestals nearby.",
+    "translation": "你看不懂这一页上的文字，但那幅草图引起了你的兴趣：月亮正向附近的基座投下强烈的光芒。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3594,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3594,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3597,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level27",
+    "path_id": 3597,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "The switch is missing a crank, and has no discerrnable way of turning it on.",
+    "translation": "开关缺少摇柄，也看不出有什么办法能启动它。"
+  },
+  {
+    "file": "level28",
+    "path_id": 5784,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "A totem of the Natives looms before you, marked with two glyphs from their written language. Upon close inspection one appears to be a cross, and one a bird.",
+    "translation": "一座当地人的图腾矗立在你面前，上面刻着两个他们文字中的符号。仔细一看，一个像十字，另一个像鸟。"
+  },
+  {
+    "file": "level28",
+    "path_id": 5784,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Engraved into the statue of a bat are two runes. Upon close inspection one appears to be a cross, and one a bird.",
+    "translation": "蝙蝠雕像上刻着两道符文。仔细一看，一道像十字，另一道像鸟。"
+  },
+  {
+    "file": "level31",
+    "path_id": 36735,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "Tracks lead down to the mines, but they appear to be closed to you.",
+    "translation": "有一串足迹通向矿井，但矿井似乎不对你开放。"
+  },
+  {
+    "file": "level32",
+    "path_id": 34069,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Haantriv. Ten Bloodless found their paths to the Carrion God with his silver sword. May Quaniteva bless his bones.",
+    "translation": "哈安特里夫长眠于此。他用银剑将十名无血者送去见食腐之神。愿夸尼特瓦庇佑他的遗骨。"
+  },
+  {
+    "file": "level32",
+    "path_id": 36094,
+    "index": 30,
+    "name": "~Quip Text Aptitude",
+    "source": "These flowers indicate a trapped fairy.",
+    "translation": "这些花表明有仙灵被困在这里。"
+  },
+  {
+    "file": "level32",
+    "path_id": 36094,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "A ring of purple flowers suspiciously emitting a lot of fauna.",
+    "translation": "一圈紫色的花，周围诡异地聚集着大量动物。"
+  },
+  {
+    "file": "level32",
+    "path_id": 37160,
+    "index": 31,
+    "name": "~Quip Text No Aptitude",
+    "source": "The note reads: “Dear Traveler: The phoenix vines locking this gate guard our town from monsters. You cannot cut them with a knife, or slice them with claws or talons, they will only wither under the touch of heat. Once crumbled, their ashes reform as seeds, and within a few hours will grow anew.\"",
+    "translation": "纸条上写着：“亲爱的旅人：封锁这道门的凤凰藤蔓守护着我们的城镇，使其免遭怪物侵袭。你无法用刀砍断它们，也无法用爪子或利爪将它们割开；只有热量才能令它们枯萎。它们化为碎屑后，灰烬会重新凝成种子，几小时内便会再次生长。”"
+  },
+  {
+    "file": "level36",
+    "path_id": 6788,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "With your knowledge of tongues, you can see a word spelled out in ancient Ameythevian runes on the pillar before you.",
+    "translation": "凭借你对语言的了解，你认出面前的石柱上用古代阿梅瑟维亚符文拼出了一个词。"
+  },
+  {
+    "file": "level36",
+    "path_id": 6788,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The pillar before you is marked with runes from a language that you do not recognize.",
+    "translation": "你面前的石柱上刻着一套你不认识的文字中的符文。"
+  },
+  {
+    "file": "level36",
+    "path_id": 7538,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "The studies on these shelves lead to the conclusion that the fortuitous life given to crops in the Staglands peninsulais due to underground hot springs in the north east. Tratis Saltis accrues the most variety of vegetation, though a large portion of it is toxic.  The root vegetables grown in surrounding flat areas are most plentiful. The western regions are devoid of most vegetation, especially this time of year, though connifers and other trees flourish and remain to give life to short ecosystem in spring.",
+    "translation": "书架上的研究资料得出结论：鹿原半岛的农作物之所以能茁壮生长，是因为东北部地下有温泉。特拉蒂斯·萨尔蒂斯的植被种类最为繁多，不过其中很大一部分有毒。周边平坦地带盛产根茎类蔬菜。西部地区大多缺乏植被，每年这个时节尤其如此；不过，针叶树和其他树木依然繁茂，为春季短暂的生态系统带来生机。"
+  },
+  {
+    "file": "level36",
+    "path_id": 7538,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books related to plants, flowers, and edible fungi that prosper in the Staglands. Without more insight into the subject, thumbing through the pages don't really interest you.",
+    "translation": "架上摆满了关于鹿原植物、花卉和可食用菌类的书籍。你对这个领域所知不多，随手翻阅几页也提不起兴趣。"
+  },
+  {
+    "file": "level36",
+    "path_id": 7602,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The books on this shelf are so brittle the touch of a finger crumbles their pages.",
+    "translation": "架上的书籍脆弱不堪，手指一碰，书页便化为碎屑。"
+  },
+  {
+    "file": "level36",
+    "path_id": 7742,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "The books on these shelves are written largely in Ameythevian runes, and as you scan the pages you are surprised to find that they largely contain children's tales written down as short stories. The person buried in this tomb must have been simple of mind, if large of purse, or merely a lover of fiction.",
+    "translation": "这些书架上的书大多以阿梅瑟维亚符文写成。你翻阅书页时惊讶地发现，里面大多是记下来的儿童故事，篇幅都很短。埋在这座墓中的人想必头脑简单，倒是家财颇丰；又或者，他只是个小说爱好者。"
+  },
+  {
+    "file": "level36",
+    "path_id": 7742,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These shelves are full of organized books mostly dealing with tongues of the Staglands. Without more skill you cannot read hardly a word inside.",
+    "translation": "这些书架上整齐摆满了书籍，大多讲述鹿原的语言。你本事不够，几乎一个字也读不懂。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16057,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A large tome detailing the clerical duties and reports within the temple . The trivial nature of the manuscripts within are of no use to you.",
+    "translation": "一册厚重的大部头，记载着寺庙里的教务和报告。里面的手稿内容琐碎，对你毫无用处。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16063,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This table includes some spools of braided sinew, dried leathers of various sizes and stack sizes and many sheets of parchment. A well used awl is placed on top of a stack of heavily manuscripted stories about the history of Lumen Forten.  You consider that you should have given Erlein more work to keep him busy, but secede that the art is well inked.",
+    "translation": "桌上有几卷编好的筋腱、大小不一的干皮革，以及许多张羊皮纸。一把用旧的锥子放在一摞写满文字的故事手稿上，讲述的是卢门福滕的历史。你觉得当初该多给厄莱因安排些活儿，好让他忙起来；不过，你断定这门手艺的墨迹写得确实漂亮。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16213,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A large tome detailing the clerical duties and reports within the temple . The trivial nature of the manuscripts within are of no use to you.",
+    "translation": "一册厚重的大部头，记载着寺庙里的教务和报告。里面的手稿内容琐碎，对你毫无用处。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16329,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Duck soup is stewing.",
+    "translation": "鸭汤正在炖煮。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16440,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "Browsing the catelogue, you quickly see that it is an assortment of work from Eastern and Northern researchers studying Bloodless lines. These are mostly stories of events and seen occurances in regions outside the Staglands, but more topically you assess that a few Hunters had tracked down a brood that traveled south to the Staglands peninsula, but didn't record anything after their pursuit started in amnw 1016.",
+    "translation": "你翻看目录，很快发现里面汇集了东西方研究者对无血者族系的研究。大多是关于鹿原以外地区的事件和见闻；更值得注意的是，你发现有几名猎人追踪到一支南下前往鹿原半岛的巢群，但自他们于安姆恩 1016 年开始追踪后，便再无记录。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16440,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The volumes within these shelves are bound in thick ox-leathers and old bronze frames. Scattered about are also scrolls of diagrams and charts dealing with the Bloodless and mortals, though without further philosphical insight you don't quite understand what they would mean.",
+    "translation": "这些书架上的书卷用厚实的牛皮和古铜框装订。四周还散落着一些图表卷轴，内容涉及无血者与凡人；但你缺乏更深入的哲学见识，不太明白这些东西的含义。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16506,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This basket contains a carcass of the kimi crustacean, a sea creature native to the Lachovinian Isles and valuable for it's gem-crusted shell. ",
+    "translation": "这个篮子里有一具基米甲壳类生物的尸体。这种海生物原产于拉霍维尼亚群岛，因其覆有宝石的外壳而价值不菲。 "
+  },
+  {
+    "file": "level4",
+    "path_id": 16506,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Basketed is the carcass of some kind of large crustacean creature. It doesn't appear native to the area. You assume it will be cooked.",
+    "translation": "篮子里装着一具大型甲壳类生物的尸体。它似乎并非本地物种。你猜它会被拿去烹煮。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16605,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These shelves are full of organized books mostly dealing with histories outside the Staglands peninsula, and you don't scan anything of usefulness.",
+    "translation": "这些书架上整齐摆满了书，大多讲述鹿原半岛以外的历史。你没找到什么有用的内容。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16694,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This table is full of books and notes written by Erlein about the history of the temple, and his predecessors. You see some familiar names who all were humble servants of centuries past, but don't find anything particularly useful that they did.",
+    "translation": "桌上堆满了厄莱因写的书籍和笔记，内容涉及神殿的历史及历任侍从。你看到几个熟悉的名字，他们都是几个世纪前谦逊的侍从，但没发现他们做过什么特别有用的事。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16899,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books pertaining to bronze craft,  providing insight into anything from agricultural supplies and craft tools to simple weapons. You don't find anything that could help your task.",
+    "translation": "书架上摆着许多关于青铜工艺的书，从农业用品、工艺工具到简易武器，无所不包。你没找到能帮上忙的东西。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16906,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A roasting duck.",
+    "translation": "一只烤鸭。"
+  },
+  {
+    "file": "level4",
+    "path_id": 16929,
+    "index": 26,
+    "name": "~Quip Text No Aptitude",
+    "source": "A letter accounted to ERLEIN'S BROTHER which Erlein appears to be writing. Beyond the salutations, the only word he has scribed so far is a very elegant \"The\".",
+    "translation": "这是一封写给厄莱因哥哥的信，似乎是厄莱因正在写的。除了称呼之外，他目前只写下了一个十分优雅的词：“The”。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17031,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A roasting duck.",
+    "translation": "一只烤鸭。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17199,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of uncategorized books detailing banal topics, anything from tweed weights, cloak makers in Corem and Rumin, history of sea-wars to the East, and other topics that do not aid you at this time.",
+    "translation": "书架上摆着些未分类的书，内容都是些琐碎话题，从粗呢布料的重量、科雷姆和鲁明的斗篷匠，到东方海战史，还有其他眼下对你毫无帮助的内容。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17232,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "The volumes date back roughly four centuries of Taratorith Houses, and you quickly gather that in spite of their small feuds, lack of supplies in their desert lands is what have pushed the once isolated Houses south.  Different houses are now capitalizing and occupying these trade routes, and you fathom the marriage alliances now forming will end in blood both on the routes and in their homeland.",
+    "translation": "这些书大约记载了四百年来塔拉托里斯各家族的历史。你很快看出，尽管各家族间偶有小摩擦，沙漠领地物资匮乏才是那些曾经与世隔绝的家族南下的原因。如今各家族都在争夺并占据这些商路，你也明白，正在形成的联姻最终会让商路和他们的故土都血流成河。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17232,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books detailing the history of different lords and great Houses of the northern Taratorith realms. Without more noble insight, you don't find anything of use.",
+    "translation": "书架上摆着许多书，记述北部塔拉托里斯诸领地不同领主和大家族的历史。若没有更多贵族方面的见识，你也找不到有用的内容。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17471,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A large group of honeyed wine remains here, likely the last of what wasn't used for the festival.",
+    "translation": "这里还剩下一大批蜂蜜酒，很可能是节庆时没用完的最后一批存酒。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17516,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A disorganized number of volumes that pertain to anything from sheep hearding, species of creatures to the east, and agricultural studies. You gather a land owner must have browsed the selection.",
+    "translation": "这些书杂乱无章，内容从养羊、东方生物的种类到农业研究，无所不包。看来曾有位地主翻阅过这些书。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17536,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A dusty book.",
+    "translation": "一本积满灰尘的书。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17602,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The aqueduct mechanics of the temple is a luxury rarely seen.",
+    "translation": "神殿的渡槽系统实属罕见的奢侈设施。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17790,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Water is boiling in this pot.",
+    "translation": "锅里的水正在沸腾。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17915,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books about the mechanics of wood craft. You find volumes which detail fishing boats to wagons, though nothing of importance to you now.",
+    "translation": "书架上摆着许多关于木工技艺的书。从渔船到马车都有详尽介绍，不过眼下对你没什么重要的。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17935,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Peering inside the oven, you see a tray of hard cookies.",
+    "translation": "你往烤炉里一看，见到一盘硬饼干。"
+  },
+  {
+    "file": "level4",
+    "path_id": 17977,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of uncatagorized books detailing banal topics, anything from tweed weights, cloak makers in Corem and Rumin, history of sea-wars to the East, and other topics that do not aid you at this time.",
+    "translation": "书架上摆着些未分类的书，内容都是些琐碎话题，从粗呢布料的重量、科雷姆和鲁明的斗篷匠，到东方海战史，还有其他眼下对你毫无帮助的内容。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18086,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This statue depicts you beckoning the first settlers to safety.",
+    "translation": "这尊雕像描绘的是你向最早的定居者招手，引领他们前往安全之处。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18111,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books pertaining to local histories of the Staglands, though glancing through titles you don't find anything pertinent.",
+    "translation": "书架上摆着许多关于鹿原各地历史的书，但你随手翻了翻目录，没发现相关内容。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18493,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The remains of a large feast: seared oxen meats, vegetables and fruits you don't quite recognize along with a multitude of different spiced soups surrounded by a few empty wine glasses. You note that your acolytes do quite well for themselves.",
+    "translation": "一场盛宴留下的残羹冷炙：烤得焦香的牛肉、蔬菜和水果（你认不出其中一些），还有许多不同香料烹制的汤，旁边散落着几只空酒杯。看来你的侍僧们过得相当不错。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18504,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Peering into the oven, you see a thin, flat bread.",
+    "translation": "你往烤炉里一看，见到一张薄薄的扁面包。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18618,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "The studies on these shelves lead to the conclusion that the fortuitous life given to crops in the Staglands peninsulais due to underground hot springs in the north east. Tratis Saltis accrues the most variety of vegetation, though a large portion of it is toxic.  The root vegetables grown in surrounding flat areas are most plentiful. The western regions are devoid of most vegetation, especially this time of year, though conifers and other trees flourish and remain to give life to a short ecosystem in spring.",
+    "translation": "书架上的研究表明，鹿原半岛的作物之所以能生长得如此繁茂，是因为东北部有地下温泉。特拉蒂斯·萨尔蒂斯的植被种类最丰富，但其中很大一部分有毒。周边平坦地带出产的根茎类蔬菜最为丰富。西部地区几乎没有植被，尤其是在每年的这个时节；不过，针叶树和其他树木依然繁茂，为春季短暂的生态系统带来生机。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18618,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books related to plants, flowers, and edible fungi that prosper in the Staglands. Without more insight into the subject, thumbing through the pages doesn't really interest you.",
+    "translation": "书架上摆着许多关于鹿原植物、花卉和可食用菌类的书。你对这个领域了解不多，随手翻了几页也提不起兴趣。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18627,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The aqueduct mechanics of the temple is a luxury rarely seen.",
+    "translation": "神殿的渡槽系统实属罕见的奢侈设施。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18712,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "While perusing titles and some content of the manuscripts and pictures, you realize that a lot of the stories are falsified or heavily in the perspective of a post-Ameythevian Staglands. The Ameythevians are seen as indifferent to a lot of the problems north of Corem.  While their presence and aid is what allowed the districts to prosper or at least survive in a state they are today, these manuscripts suggest the hero soldiers and dukes are the ones which fortified the peninsula proper.",
+    "translation": "你翻看手稿和图画的目录及部分内容后，发现其中许多故事都是伪造的，或是深受阿梅瑟维亚人来到鹿原之后的视角影响。书中把阿梅瑟维亚人描绘成对科雷姆以北的许多问题漠不关心。尽管正是他们的到来和援助，才让各区得以繁荣，至少得以维持现状，但这些手稿却暗示，巩固半岛本土的功臣是那些英雄士兵和公爵。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18712,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of simple volumes that are covered in pictures and diagrams that tell a variety of stories. Some are historical legends and other local justices and heroic stories, and are likely entertaining for illiterate settlers, though without more insight into law you can't make out a pattern of the stories.",
+    "translation": "书架上摆着许多图文并茂的简易读物，讲述着各种故事。有些是历史传说，有些是当地的公正事迹和英雄故事，想必能让不识字的定居者看得津津有味；不过你对法律了解不多，看不出这些故事有何规律。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18718,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This large tome might look boring to most, but you notice that the footnotes contain interesting information on the early Staglands settlers.",
+    "translation": "这本大部头的书对大多数人来说或许很无聊，但你注意到脚注里记载着有关鹿原早期定居者的有趣信息。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18718,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A large tome detailing the clerical duties and reports within the temple . The trivial nature of the manuscripts within are of no use to you.",
+    "translation": "一本大部头的书，记载着神殿里的文书工作和报告。手稿内容琐碎，对你毫无用处。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18846,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Bottles of mead.",
+    "translation": "几瓶蜂蜜酒。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18943,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "Reading futher into the text of the region's winged race of fairies, you find that they are indeed not only a rare creature, but of magical origin. While not discerning quite where they fairies could spawn from, you do find that these creatures are often captured within the confines of plants with violet flowers and pods that secrete a toxin that both attracts and cripples them, which in turn are consumed by the plant to then be spread via local insects. Apparently the heart and brain of the fairy are delicacies with magical nutrients, and there are other accounts of travelers who have talked to live ones.",
+    "translation": "继续深入阅读关于本地有翼仙灵族群的记载，你发现它们确实不仅是罕见生物，而且具有魔法起源。虽然无法确切辨明仙灵从何处诞生，但你发现这些生物常被困在开紫色花朵的植物中。植物的荚果会分泌毒素，既能吸引仙灵，也会使它们瘫痪；随后植物便吞食仙灵，并借由当地昆虫传播。显然，仙灵的心脏和大脑是富含魔法营养的珍馐；还有其他记载提到，旅行者曾与活着的仙灵交谈。"
+  },
+  {
+    "file": "level4",
+    "path_id": 18943,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This book talks about an reclusive race of winged fairies that have been seen throughout the Staglands. While the race seem quite interesting and exotic, without more knowledge of woodland creatures you're not sure what information you could gather from the text.",
+    "translation": "这本书讲述了一种隐居的有翼仙灵族群，它们曾在鹿原各地被人目击。这一族群似乎相当有趣又奇异，但你对林地生物所知不多，不确定能从书中读出什么信息。"
+  },
+  {
+    "file": "level4",
+    "path_id": 19070,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Shelves of books relating to Lachovinian scholar’s research of longboats, you imagine this information is quite valuable. ",
+    "translation": "一排排书籍记录着拉霍维尼亚学者对长船的研究，你觉得这些资料相当珍贵。 "
+  },
+  {
+    "file": "level41",
+    "path_id": 15580,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "On the shelf you see a book that contains the philosophy riding the Ameythevian nobility, warning that inbreeding with other races will dilute the power of the Ameythevian traders and discussing ways to consolidate land and trade within the few noble lines in the Staglands.",
+    "translation": "书架上有一本书，记载着阿梅瑟维亚贵族奉行的哲学：警告说，与其他种族通婚会削弱阿梅瑟维亚商人的力量；书中还探讨了如何将鹿原的土地和贸易集中到少数贵族家族手中。"
+  },
+  {
+    "file": "level41",
+    "path_id": 15580,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A book detailing the lines of nobility of the Staglands. Without more knowledge of the nobility here, you might as well be reading goblins tongue.",
+    "translation": "一本详述鹿原贵族世系的书。若你对这里的贵族不够了解，读它就跟读地精语没两样。"
+  },
+  {
+    "file": "level45",
+    "path_id": 3941,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A statue devoted to the Moon Lord Necholai.",
+    "translation": "一尊供奉月之领主内霍莱的雕像。"
+  },
+  {
+    "file": "level45",
+    "path_id": 4494,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A statue devoted to the Moon Lord Necholai.",
+    "translation": "一尊供奉月之领主内霍莱的雕像。"
+  },
+  {
+    "file": "level46",
+    "path_id": 4677,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "These flowers indicate a trapped fairy.",
+    "translation": "这些花说明有仙灵被困在这里。"
+  },
+  {
+    "file": "level46",
+    "path_id": 4677,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A ring of purple flowers suspiciously emitting a lot of fauna.",
+    "translation": "一圈紫色花朵，诡异地散发出浓郁的动物气息。"
+  },
+  {
+    "file": "level46",
+    "path_id": 5039,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A statue devoted to the Moon Lord Necholai.",
+    "translation": "一尊供奉月之领主内霍莱的雕像。"
+  },
+  {
+    "file": "level49",
+    "path_id": 6522,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "These flowers indicate a trapped fairy.",
+    "translation": "这些花说明有仙灵被困在这里。"
+  },
+  {
+    "file": "level49",
+    "path_id": 6522,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A ring of purple flowers suspiciously emitting a lot of fauna.",
+    "translation": "一圈紫色花朵，诡异地散发出浓重的动物气息。"
+  },
+  {
+    "file": "level5",
+    "path_id": 18709,
+    "index": 26,
+    "name": "~Quip Text Aptitude",
+    "source": "These flowers indicate a trapped fairy.",
+    "translation": "这些花说明有仙灵被困在这里。"
+  },
+  {
+    "file": "level5",
+    "path_id": 18709,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "A ring of purple flowers suspiciously emitting a lot of fauna.",
+    "translation": "一圈紫色花朵，诡异地散发着浓烈的动物气息。"
+  },
+  {
+    "file": "level51",
+    "path_id": 30427,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Wand Maker",
+    "translation": "魔杖匠"
+  },
+  {
+    "file": "level51",
+    "path_id": 31329,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Wand Maker",
+    "translation": "魔杖匠"
+  },
+  {
+    "file": "level51",
+    "path_id": 31682,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The Radiant Stave",
+    "translation": "辉光法杖"
+  },
+  {
+    "file": "level51",
+    "path_id": 31797,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Sweet Meats & Treats",
+    "translation": "美味肉食与甜点"
+  },
+  {
+    "file": "level51",
+    "path_id": 33994,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Exotic Armorer",
+    "translation": "异域护甲商"
+  },
+  {
+    "file": "level51",
+    "path_id": 34665,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Spices of the Staglands",
+    "translation": "鹿原香料"
+  },
+  {
+    "file": "level51",
+    "path_id": 34900,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "General Store",
+    "translation": "杂货店"
+  },
+  {
+    "file": "level51",
+    "path_id": 35447,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Elixirs & Alchemy",
+    "translation": "药剂与炼金术"
+  },
+  {
+    "file": "level54",
+    "path_id": 7535,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A statue devoted to the Moon Lord Necholai.",
+    "translation": "一尊供奉月之领主内霍莱的雕像。"
+  },
+  {
+    "file": "level54",
+    "path_id": 7618,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The books on this shelf are so brittle the touch of a finger crumbles their pages.",
+    "translation": "这架书架上的书脆弱不堪，手指一碰，书页便碎成了渣。"
+  },
+  {
+    "file": "level54",
+    "path_id": 7667,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "You pick up a book and are intrigued by the depth and dedication someone has taken to recording the noble lines and royal families of the ancient races in the Staglands. Most abruptly come to a halt many centuries ago, but you are engrossed with reading tales of their deeds, good and evil, and the rise and fall of their fortunes.",
+    "translation": "你拿起一本书，惊叹于有人如此用心详尽地记录鹿原古代种族的贵族世系和王室家族。大多数记录在数百年前便戛然而止，但你仍沉浸在他们的事迹中，品读他们的善恶，以及家族命运的兴衰。"
+  },
+  {
+    "file": "level54",
+    "path_id": 7667,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These shelves are filled with tomes recording the noble lines and their doings in the Staglands, dating back more than 1000 years. Without more insight into the subject, thumbing through the pages don't really interest you.",
+    "translation": "这些书架上摆满了记录鹿原贵族世系及其行事的典籍，记载可追溯至一千多年前。你对这方面所知不多，翻阅这些书页实在提不起兴趣。"
+  },
+  {
+    "file": "level54",
+    "path_id": 7728,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A pot of porridge is cooking over the fire.",
+    "translation": "一锅粥正在火上煮着。"
+  },
+  {
+    "file": "level54",
+    "path_id": 7912,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The book on this pedestal is so brittle the touch of a finger crumbles their pages.",
+    "translation": "底座上的书脆得不堪一击，手指一碰，书页便碎成粉末。"
+  },
+  {
+    "file": "level54",
+    "path_id": 8035,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "With your knowledge of tongues, you can see a word spelled out in ancient Ameythevian runes on the pillar before you.",
+    "translation": "凭借你对语言的了解，你看出眼前柱子上的古代阿梅瑟维亚符文拼出了一个词。"
+  },
+  {
+    "file": "level54",
+    "path_id": 8035,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The pillar before you is marked with runes from a language that you do not recognize.",
+    "translation": "眼前的柱子上刻着一套你认不出的语言文字。"
+  },
+  {
+    "file": "level54",
+    "path_id": 8799,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The book on this pedestal is so brittle the touch of a finger crumbles their pages.",
+    "translation": "底座上的书脆得不堪一击，手指一碰，书页便碎成粉末。"
+  },
+  {
+    "file": "level54",
+    "path_id": 8913,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "Inside these tomes you are amazed to read the theories behind the ancient's search for immortality, and immerse yourself in the records of their attempts to transfer their essences into these books.",
+    "translation": "读着这些典籍，你惊叹于古人探求永生的理论，并沉浸在他们试图将自身精魂转移进这些书中的记录里。"
+  },
+  {
+    "file": "level54",
+    "path_id": 8913,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These shelves are filled with indecipherable ramblings of the ancients. Without more skill you cannot comprehend the meaning of these tomes.",
+    "translation": "这些书架上堆满了古人留下的晦涩难懂的胡言乱语。没有更高的学识，你无法读懂这些典籍的内容。"
+  },
+  {
+    "file": "level56",
+    "path_id": 5635,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This journal has aged so poorly as to be wholly unreadable.",
+    "translation": "这本日记年代久远，已经彻底无法辨读。"
+  },
+  {
+    "file": "level56",
+    "path_id": 6355,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "You cannot pick up the journal for fear that it will crumble in your hands, but you are able to make out the words on the open page. “With an incantation, and victim on the alter, “paaria morc!” and the lock with falter.”",
+    "translation": "你不敢拿起这本日记，生怕它在手中碎掉，但还是辨认出了摊开那页上的字句：“念出咒语，将祭品置于祭坛上，‘paaria morc!’，锁便会松动。”"
+  },
+  {
+    "file": "level57",
+    "path_id": 3526,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "Tomes detailing merchant activity for the last decade.",
+    "translation": "记载过去十年商贸活动的典籍。"
+  },
+  {
+    "file": "level57",
+    "path_id": 3530,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Tomes detailing merchant activity for the last decade.",
+    "translation": "记载过去十年商贸活动的典籍。"
+  },
+  {
+    "file": "level57",
+    "path_id": 3627,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Tomes detailing merchant activity for the last decade.",
+    "translation": "记载过去十年商贸活动的典籍。"
+  },
+  {
+    "file": "level57",
+    "path_id": 3831,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This book lists spices commonly found in the Staglands",
+    "translation": "这本书列出了鹿原常见的香料。"
+  },
+  {
+    "file": "level57",
+    "path_id": 3834,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Tomes detailing merchant activity for the last decade.",
+    "translation": "记载过去十年商贸活动的典籍。"
+  },
+  {
+    "file": "level58",
+    "path_id": 7645,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The floor above is filled with small rooms only fit for sleeping quarters, and you don't find anything of interest.",
+    "translation": "楼上都是些仅供睡觉的小房间，你没发现任何值得留意的东西。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5636,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This door leads to small storage area of little interest.",
+    "translation": "这扇门通往一处不太值得留意的小型储藏室。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5642,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These tomes contain shipping records.",
+    "translation": "这些典籍里记录着货运账目。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5824,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "With your herbology knowledge, you realize this blue ink is a type frequently found in Emerald Metalis and commonly used by the Natives",
+    "translation": "凭借你的草药学知识，你认出这种蓝色墨水是翡翠梅塔利斯常见的一种，也常被当地原住民使用。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5824,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "This contains a natural blue ink, but you do not have the skill to identify it.",
+    "translation": "这里装着一种天然蓝色墨水，但你没有辨认它的本领。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5866,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "Inside these tomes you recognize noble lines of family and are surprised to see records of servants that they claim to be their own.",
+    "translation": "翻阅这些典籍，你认出了贵族世系，惊讶地发现其中记载的仆人竟被他们声称是自家人。"
+  },
+  {
+    "file": "level59",
+    "path_id": 5866,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These tomes contain records of names, but you do not recognize any of the noble lines listed.",
+    "translation": "这些典籍记着一些名字，但你认不出其中列出的任何贵族世系。"
+  },
+  {
+    "file": "level59",
+    "path_id": 6082,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "These tomes contain shipping records.",
+    "translation": "这些典籍里记录着货运账目。"
+  },
+  {
+    "file": "level8",
+    "path_id": 40356,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石头已经风化破碎，无法辨读。"
+  },
+  {
+    "file": "level8",
+    "path_id": 40470,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Liviu\namnw 1186 - 1218\nBravely served as an Arbiter of Orf's Bridge\nDied defending Lumen Targ from bandits\nRequested burial in home town",
+    "translation": "此处安葬着利维乌\namnw 1186 - 1218\n曾勇敢地担任奥尔夫桥的仲裁官\n为保护卢门塔格免遭劫匪侵袭而死\n遗愿是葬在故乡"
+  },
+  {
+    "file": "level8",
+    "path_id": 40858,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Sir Avantis\namnw 1068 - 1110\nSworn shield to the moon Lord Necholai, Vykin of Starlight Iron\nValiantly fought back the haunting plights of the Staglands under Erlein II.",
+    "translation": "此处安葬着阿凡提斯爵士\namnw 1068 - 1110\n他是月之领主内霍莱——星辉铁之维金——的誓约护卫\n在厄莱因二世治下，曾英勇击退困扰鹿原的种种祸患。"
+  },
+  {
+    "file": "level8",
+    "path_id": 40874,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 41370,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 41624,
+    "index": 27,
+    "name": "~Quip Text No Aptitude",
+    "source": "Bogumil & Borifus",
+    "translation": "博古米尔与博里福斯"
+  },
+  {
+    "file": "level8",
+    "path_id": 41961,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Tantalizing Tonics",
+    "translation": "诱人补剂"
+  },
+  {
+    "file": "level8",
+    "path_id": 42046,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 42089,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A well",
+    "translation": "一口井"
+  },
+  {
+    "file": "level8",
+    "path_id": 42880,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Mya\namnw 1172 -  1198\nDied defending family from farmland bandit raid",
+    "translation": "此处安葬着米娅\namnw 1172 -  1198\n为保护家人免遭农田劫匪袭击而死"
+  },
+  {
+    "file": "level8",
+    "path_id": 43210,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 43521,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 43694,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A duck is roasting over the spit.",
+    "translation": "一只鸭子正在烤架上烤着。"
+  },
+  {
+    "file": "level8",
+    "path_id": 44094,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 44903,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Adelina Costeliv\namnw 1201 - 1235\nDied protecting her family from beasts below town",
+    "translation": "此处安葬着阿德莉娜·科斯特利夫\namnw 1201 - 1235\n为保护家人免遭镇下的野兽伤害而死"
+  },
+  {
+    "file": "level8",
+    "path_id": 45562,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Rogneda\namnw 1189 - 1218\nBravely served as an Arbiter of Orf's Bridge\nDied defending Lumen Targ from bandits\nRequested burial in home town\n",
+    "translation": "此处安葬着罗格涅达\namnw 1189 - 1218\n曾勇敢地担任奥尔夫桥的仲裁官\n为保护卢门塔格免遭劫匪侵袭而死\n遗愿是葬在故乡\n"
+  },
+  {
+    "file": "level8",
+    "path_id": 45655,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 46328,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A duck is roasting over the spit.",
+    "translation": "一只鸭子正在烤架上烤着。"
+  },
+  {
+    "file": "level8",
+    "path_id": 46385,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Dame Ecaterina\namnw 1096- 1136\n2nd Constable of Lumen Targ\nLead militia assault on natives in eastern mountains",
+    "translation": "此处安葬着埃卡特琳娜女爵\namnw 1096- 1136\n卢门塔格的第二任治安官\n率领民兵袭击东部山区的原住民"
+  },
+  {
+    "file": "level8",
+    "path_id": 46808,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 46978,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Theadore Leslie\namnw 1160 - 1191\nReasons of death unknown, found as skeleton in woods near Lumen Forten with an unusually long smoking pipe still in mouth.",
+    "translation": "此处安葬着西奥多·莱斯利\namnw 1160 - 1191\n死因不明；人们在卢门福滕附近的树林中发现了他的骸骨，嘴里还叼着一支格外长的烟斗。"
+  },
+  {
+    "file": "level8",
+    "path_id": 47218,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Sir Iosif\namnw 1082 - 1115\n1st Constable of Lumen Targ\nDefended town from native attack",
+    "translation": "此处安葬着约西夫爵士\namnw 1082 - 1115\n卢门塔格的第一任治安官\n曾抵御原住民的袭击，保卫城镇"
+  },
+  {
+    "file": "level8",
+    "path_id": 47951,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Soren\namnw 1178 - 121\nBravely served as an Arbiter of Orf's Bridge\nDied defending Lumen Targ from bandits\nRequested burial in home town",
+    "translation": "此处安葬着索伦\namnw 1178 - 121\n曾勇敢地担任奥尔夫桥的仲裁官\n为保护卢门塔格免遭劫匪侵袭而死\n遗愿是葬在故乡"
+  },
+  {
+    "file": "level8",
+    "path_id": 48342,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Nicu III \namnw 1193 - 1218\nBravely served as an Arbiter of Orf's Bridge\nDied defending Lumen Targ from bandits\nRequested burial in home town",
+    "translation": "此处安葬着尼库三世 \namnw 1193 - 1218\n曾勇敢地担任奥尔夫桥的仲裁官\n为保护卢门塔格免遭劫匪侵袭而死\n遗愿是葬在故乡"
+  },
+  {
+    "file": "level8",
+    "path_id": 48810,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 48990,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Crow's Nest",
+    "translation": "乌鸦巢"
+  },
+  {
+    "file": "level8",
+    "path_id": 49954,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "Here lies Grigoril\namnw 1183 - 1218\nBravely served as an Arbiter of Orf's Bridge\nDied defending Lumen Targ from bandits\nRequested burial in home town",
+    "translation": "此处安葬着格里戈里尔\namnw 1183 - 1218\n曾勇敢地担任奥尔夫桥的仲裁官\n为保护卢门塔格免遭劫匪侵袭而死\n遗愿是葬在故乡"
+  },
+  {
+    "file": "level8",
+    "path_id": 50535,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level8",
+    "path_id": 51000,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "The stone has crumbled beyond readability",
+    "translation": "石碑已碎裂，无法辨认。"
+  },
+  {
+    "file": "level9",
+    "path_id": 28996,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This is no simple totem, but a poison trap set by natives. Mayhap you can disable it with your knowledge of the woods.",
+    "translation": "这可不是普通的图腾，而是原住民设下的毒陷阱。也许你能凭借林野学识将它解除。"
+  },
+  {
+    "file": "level9",
+    "path_id": 28996,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A totem flanked with human skulls.",
+    "translation": "两侧立着人类头骨的图腾。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29334,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This is no simple totem, but a poison trap set by natives. Mayhap you can disable it with your knowledge of the woods.",
+    "translation": "这可不是普通的图腾，而是原住民设下的毒陷阱。也许你能凭借林野学识将它解除。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29334,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A totem flanked with human skulls.",
+    "translation": "两侧立着人类头骨的图腾。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29413,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This is no simple totem, but a poison trap set by natives. Mayhap you can disable it with your knowledge of the woods.",
+    "translation": "这可不是普通的图腾，而是原住民设下的毒陷阱。也许你能凭借林野学识将它解除。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29413,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A totem flanked with human skulls.",
+    "translation": "两侧立着人类头骨的图腾。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29748,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This is no simple totem, but a poison trap set by natives. Mayhap you can disable it with your knowledge of the woods.",
+    "translation": "这可不是普通的图腾，而是原住民设下的毒陷阱。也许你能凭借林野学识将它解除。"
+  },
+  {
+    "file": "level9",
+    "path_id": 29748,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A totem flanked with human skulls.",
+    "translation": "两侧立着人类头骨的图腾。"
+  },
+  {
+    "file": "level9",
+    "path_id": 30504,
+    "index": 31,
+    "name": "~Quip Text Aptitude",
+    "source": "This is no simple totem, but a poison trap set by natives. Mayhap you can disable it with your knowledge of the woods.",
+    "translation": "这可不是普通的图腾，而是原住民设下的毒陷阱。也许你能凭借林野学识将它解除。"
+  },
+  {
+    "file": "level9",
+    "path_id": 30504,
+    "index": 32,
+    "name": "~Quip Text No Aptitude",
+    "source": "A totem flanked with human skulls.",
+    "translation": "两侧立着人类头骨的图腾。"
+  }
+]

@@ -1,0 +1,371 @@
+[
+  {
+    "path_id": 9810,
+    "state_name": "Start",
+    "state": 0,
+    "param": 13,
+    "source": "Your Knowledge____________@@@____________",
+    "translation": "你的知识____________@@@____________"
+  },
+  {
+    "path_id": 9810,
+    "state_name": "Start",
+    "state": 0,
+    "param": 14,
+    "source": "Prefixes______Vrosk:______Chant to curse a target____________Maen:______Chant to change your environment ",
+    "translation": "前缀______Vrosk：______吟唱以诅咒目标____________Maen：______吟唱以改变周遭环境 "
+  },
+  {
+    "path_id": 9810,
+    "state_name": "Start",
+    "state": 0,
+    "param": 18,
+    "source": "Of note: ______Incantation must include prefix rune, true name of individual and action rune. Curses become more powerful with more skill",
+    "translation": "请注意：______咒语必须包含前缀符文、个体真名和行动符文。技能越高，诅咒威力越强"
+  },
+  {
+    "path_id": 9810,
+    "state_name": "Fail",
+    "state": 5,
+    "param": 6,
+    "source": "... Incantation Failed",
+    "translation": "……咒语失败"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 3",
+    "state": 0,
+    "param": 0,
+    "source": "I finally tracked the Moon Lord to the western coast.",
+    "translation": "我终于在西海岸追踪到了月之领主。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 4",
+    "state": 1,
+    "param": 0,
+    "source": "My heart sang to see my lord descend alive, though only for a moment, for I could not overcome a feeling of dread as I drew the letter from my coat.",
+    "translation": "看到我的主君活着降临，我心中欣喜不已，尽管只是一瞬。可当我从外衣中取出那封信时，心头不禁涌起一阵恐惧。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 5",
+    "state": 2,
+    "param": 0,
+    "source": "I had a brief hope the summons it bore would be dismissed, but I saw intrigue flare in the god's eyes, and I knew they would be answered.",
+    "translation": "我曾短暂地希望，信中带来的召唤会被驳回；可我看见神祇眼中闪过一丝谋算，便知道他们会应召而去。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 6",
+    "state": 3,
+    "param": 0,
+    "source": "I dared not speak against my lord, but...I fear there is no good to come of heeding this demand.",
+    "translation": "我不敢违逆主君，可……我怕听从这道命令不会有好结果。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 7",
+    "state": 4,
+    "param": 0,
+    "source": "Only sorrow seems to follow the footsteps of gods that linger on Vol.",
+    "translation": "逗留在沃尔的诸神，似乎总会招来悲伤。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "State 2",
+    "state": 6,
+    "param": 0,
+    "source": "And now we sail, East, back to a host I am not eager to see again.",
+    "translation": "如今我们扬帆向东，回去面对一群我实在不想再见的人。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 9",
+    "state": 8,
+    "param": 0,
+    "source": "My father Erlein might have been able to persuade the Moon Lord otherwise, but I could not match wills with such a force.",
+    "translation": "我的父亲厄莱因或许能说服月之领主改变主意，但面对如此强大的力量，我无力与之抗衡。"
+  },
+  {
+    "path_id": 10610,
+    "state_name": "Add 10",
+    "state": 9,
+    "param": 0,
+    "source": "I faltered… and to the East, we sail.",
+    "translation": "我退缩了……于是，我们扬帆向东。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Forten",
+    "state": 6,
+    "param": 0,
+    "source": "As you shake hands and prepare to part ways, ",
+    "translation": "你们握手道别时，"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Forten",
+    "state": 6,
+    "param": 2,
+    "source": " begrudgingly mentions intentions to return to Lumen Forten, and might be willing to join your party again if you journey that way.",
+    "translation": "不情愿地提到打算回卢门福滕。若你们途经那里，对方或许愿意再次加入队伍。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Lebez",
+    "state": 7,
+    "param": 0,
+    "source": "As you shake hands and prepare to part ways, ",
+    "translation": "你们握手道别时，"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Lebez",
+    "state": 7,
+    "param": 2,
+    "source": " mentions intentions to look for work in Lebez, and might be willing to join your party again if you journey that way.",
+    "translation": "提到打算去莱贝兹找工作。若你们途经那里，对方或许愿意再次加入队伍。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Consil",
+    "state": 8,
+    "param": 0,
+    "source": "As you shake hands and prepare to part ways, ",
+    "translation": "你们握手道别时，"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Consil",
+    "state": 8,
+    "param": 2,
+    "source": " begrudgingly mentions intentions to return to the Emerald Metalis Consil, and might be willing to join your party again if you journey that way.",
+    "translation": "不情愿地提到打算回翡翠梅塔利斯议政会。若你们途经那里，对方或许愿意再次加入队伍。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Hallows",
+    "state": 9,
+    "param": 0,
+    "source": "The Native has yet to pick up on civilized niceties like shaking hands, and after a few moments of shuffling feet and fidgeting it informs you that it will be returning to the Hallowed Doors, if you wish to travel together again.",
+    "translation": "这位原住民还不懂握手之类的文明礼节。它挪着脚步、局促不安了片刻，随后告诉你，它将返回圣门；若你们还想结伴同行，随时可以再来找它。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Corem",
+    "state": 10,
+    "param": 0,
+    "source": "As you shake hands and prepare to part ways, ",
+    "translation": "你们握手道别时，"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Corem",
+    "state": 10,
+    "param": 2,
+    "source": " begrudgingly mentions intentions to bide some time in Corem, and might be willing to join your party again if you journey that way.",
+    "translation": "不情愿地提到打算在科雷姆待上一阵。若你们途经那里，对方或许愿意再次加入队伍。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Ista Cale",
+    "state": 11,
+    "param": 0,
+    "source": "As you shake hands and prepare to party ways, you ask ",
+    "translation": "你们握手道别时，你询问"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Ista Cale",
+    "state": 11,
+    "param": 2,
+    "source": " of his plans and he informs you that he intends to return to Ista Cale, but if you need further aid of his friends you can find him there.",
+    "translation": "有何打算。对方告诉你，他准备返回伊斯塔凯尔；若你需要他朋友的进一步援助，可以去那里找他。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Add",
+    "state": 15,
+    "param": 0,
+    "source": "Your new companion hastily packs a satchel for the road, and you are on your way.",
+    "translation": "新同伴匆忙收拾好上路用的挎包，你们便动身出发。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Add 2",
+    "state": 16,
+    "param": 0,
+    "source": "As Octavian and his guard leaves the tower, your unbound companions give a cry and hurl themselves at you, frenzied by the monstrous act you're about to set in motion.",
+    "translation": "奥克塔维安和他的卫兵离开高塔时，你那些未受束缚的同伴齐声呼喊，狂热地扑向你——你即将引发一场骇人暴行。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Rumin",
+    "state": 17,
+    "param": 0,
+    "source": "As you shake hands and prepare to part ways, ",
+    "translation": "你们握手道别时，"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Rumin",
+    "state": 17,
+    "param": 2,
+    "source": " mentions intentions to look for work in Rumin, and might be willing to join your party again if you journey that way.",
+    "translation": "提到打算去鲁明找工作。若你们途经那里，对方或许愿意再次加入队伍。"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Bind",
+    "state": 19,
+    "param": 0,
+    "source": "With your dismissal, ",
+    "translation": "你将"
+  },
+  {
+    "path_id": 13552,
+    "state_name": "Bind",
+    "state": 19,
+    "param": 2,
+    "source": " regains will power, and with a curse leaves you, promising only a sword in your belly if you cross paths again.",
+    "translation": "遣走后，对方重拾意志，诅咒着离去，并扬言若再相逢，便要一剑捅穿你的肚子。"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Reward",
+    "state": 30,
+    "param": 8,
+    "source": "Party rewarded with ",
+    "translation": "队伍获得了 "
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Reward",
+    "state": 30,
+    "param": 10,
+    "source": " emeralds",
+    "translation": " 翡翠币"
+  },
+  {
+    "path_id": 8834,
+    "state_name": "Item",
+    "state": 43,
+    "param": 2,
+    "source": "New item in your inventory.",
+    "translation": "获得新物品",
+    "direct_feed": true
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Destroy",
+    "state": 37,
+    "param": 2,
+    "source": "New item in inventory",
+    "translation": "获得新物品"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Give Ems",
+    "state": 39,
+    "param": 9,
+    "source": "Emeralds received",
+    "translation": "获得翡翠币"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "XP Send",
+    "state": 43,
+    "param": 4,
+    "source": " XP gain to party",
+    "translation": " 点队伍经验值"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Destroy 2",
+    "state": 47,
+    "param": 2,
+    "source": "Item removed from inventory",
+    "translation": "物品已从背包移除"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Ems",
+    "state": 48,
+    "param": 1,
+    "source": "Emeralds removed",
+    "translation": "翡翠币已移除"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Destroy 3",
+    "state": 65,
+    "param": 2,
+    "source": "Item removed from Inventory",
+    "translation": "物品已从背包移除"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Destroy 4",
+    "state": 68,
+    "param": 2,
+    "source": "Item removed from Inventory",
+    "translation": "物品已从背包移除"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Win",
+    "state": 75,
+    "param": 1,
+    "source": "Your gamble pays off, and your purse is 5 emeralds heavier______",
+    "translation": "赌赢了，你的钱袋里多了 5 枚翡翠币______"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Lose",
+    "state": 76,
+    "param": 1,
+    "source": "The wheel stops spinning, but luck was not on your side.______",
+    "translation": "轮盘停了下来，可惜运气没站在你这边。______"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Win 2",
+    "state": 78,
+    "param": 1,
+    "source": "Your gamble pays off, and your purse is 15 emeralds heavier______",
+    "translation": "赌赢了，你的钱袋里多了 15 枚翡翠币______"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Lose 2",
+    "state": 79,
+    "param": 1,
+    "source": "The wheel stops spinning, but luck was not on your side.______",
+    "translation": "轮盘停了下来，可惜运气没站在你这边。______"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Win 3",
+    "state": 81,
+    "param": 1,
+    "source": "Your gamble pays off, and your purse is 35 emeralds heavier______",
+    "translation": "赌赢了，你的钱袋里多了 35 枚翡翠币______"
+  },
+  {
+    "path_id": 9512,
+    "state_name": "Lose 3",
+    "state": 82,
+    "param": 1,
+    "source": "The wheel stops spinning, but luck was not on your side.______",
+    "translation": "轮盘停了下来，可惜运气没站在你这边。______"
+  },
+  {
+    "path_id": 10114,
+    "state_name": "Done 2",
+    "state": 14,
+    "param": 4,
+    "source": "Potion added to inventory______",
+    "translation": "药水已放入背包______"
+  }
+]

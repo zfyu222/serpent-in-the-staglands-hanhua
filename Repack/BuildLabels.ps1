@@ -28,17 +28,22 @@ if ($LASTEXITCODE) { throw 'Font patcher build failed.' }
 
 New-Item -ItemType Directory -Path $Destination | Out-Null
 $helper = Join-Path $Destination 'Staglands.ChineseLabels.dll'
+python (Join-Path $PSScriptRoot 'build_display_strings.py') --project (Split-Path $PSScriptRoot -Parent) `
+    --translation $Translation --output $build
+if ($LASTEXITCODE) { throw 'Could not generate validated NPC captions and font character set.' }
 dotnet $compiler /nologo /target:library /nostdlib /noconfig "/out:$helper" `
     "/reference:$Managed/mscorlib.dll" "/reference:$Managed/System.dll" `
-    "/reference:$Managed/UnityEngine.dll" "/reference:$Managed/Assembly-CSharp.dll" `
-    (Join-Path $PSScriptRoot 'ChineseLabels.cs')
+    "/reference:$Managed/UnityEngine.dll" "/reference:$Managed/Assembly-CSharp.dll" "/reference:$Managed/PlayMaker.dll" `
+    (Join-Path $PSScriptRoot 'ChineseLabels.cs') (Join-Path $PSScriptRoot 'MeshTextLayout.cs') `
+    (Join-Path $PSScriptRoot 'RuntimeDisplayText.cs') (Join-Path $build 'RuntimeNpcNames.cs') `
+    (Join-Path $build 'RuntimeScrollText.cs') (Join-Path $build 'RuntimeRaceTraits.cs') `
+    (Join-Path $build 'RuntimeQuickNames.cs') (Join-Path $build 'RuntimeMapPlaces.cs') `
+    (Join-Path $build 'RuntimeEncounterTypes.cs')
 if ($LASTEXITCODE) { throw 'Unity 5 font helper build failed.' }
 dotnet (Join-Path $patcher 'PatchLabels.dll') (Join-Path $Managed 'Assembly-CSharp.dll') `
     $helper (Join-Path $Destination 'Assembly-CSharp.dll')
 if ($LASTEXITCODE) { throw 'Font patch or IL verification failed.' }
-python -c "import csv, sys; from pathlib import Path; rows = csv.reader(open(sys.argv[1], encoding='utf-8-sig', newline='')); chars = sorted({c for row in rows for c in row[0] if 127 < ord(c) <= 65535 and c.isprintable()}); Path(sys.argv[2]).write_text(''.join(chars), encoding='utf-8')" `
-    $Translation (Join-Path $Destination 'Staglands.Charset.txt')
-if ($LASTEXITCODE) { throw 'Could not generate the Toolkit font character set.' }
+Copy-Item -LiteralPath (Join-Path $build 'Staglands.Charset.txt') -Destination $Destination
 
 $files = @('Assembly-CSharp.dll', 'Staglands.ChineseLabels.dll', 'Staglands.Charset.txt') | ForEach-Object {
     $originalHash = $null
